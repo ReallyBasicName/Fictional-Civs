@@ -1,1188 +1,1566 @@
 
 game.png
-size: 2048, 1024
+size: 2048, 2048
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
 BuildingIcons/Animation Studio
   rotate: false
-  xy: 1306, 868
+  xy: 4, 710
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Arcade Machine
   rotate: false
-  xy: 1522, 868
+  xy: 1264, 1916
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Arthurian Court
   rotate: false
-  xy: 1846, 868
+  xy: 4, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Blood Shrine
   rotate: false
-  xy: 1414, 760
+  xy: 1696, 1916
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Border Checkpoint
   rotate: false
-  xy: 1522, 760
+  xy: 4, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Camp Ledger
   rotate: false
-  xy: 830, 716
+  xy: 370, 1240
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Capsule
   rotate: false
-  xy: 1954, 888
+  xy: 1948, 1072
   size: 80, 80
   orig: 80, 80
   offset: 0, 0
   index: -1
+BuildingIcons/Casino
+  rotate: false
+  xy: 162, 1084
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 BuildingIcons/Chum Bucket
   rotate: false
-  xy: 4, 660
+  xy: 112, 710
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Chum Bucket
   rotate: false
-  xy: 4, 660
+  xy: 112, 710
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Clique Hideout
   rotate: false
-  xy: 220, 660
+  xy: 112, 494
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Death Egg Launch Base
   rotate: false
-  xy: 436, 660
+  xy: 622, 1648
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Dedede Arena
   rotate: false
-  xy: 938, 652
+  xy: 736, 1756
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Dreamhouse
   rotate: false
-  xy: 1586, 652
+  xy: 1276, 1808
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Eagleland Hospital
   rotate: false
-  xy: 1910, 652
+  xy: 1816, 1808
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/Gomorrah Casino
+  rotate: false
+  xy: 4, 1034
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
 BuildingIcons/Krusty Krab
   rotate: false
-  xy: 976, 436
+  xy: 1766, 1484
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Krusty Krab
   rotate: false
-  xy: 976, 436
+  xy: 1766, 1484
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/Lucky 38 Casino
+  rotate: false
+  xy: 628, 1864
+  size: 152, 152
+  orig: 152, 152
+  offset: 0, 0
+  index: -1
 BuildingIcons/MeteorTech Facility
   rotate: false
-  xy: 328, 336
+  xy: 1226, 1376
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Microgame Producer
   rotate: false
-  xy: 760, 328
+  xy: 1442, 1376
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/NCR Embassy
+  rotate: false
+  xy: 1766, 1376
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/NTV
   rotate: false
-  xy: 1084, 328
+  xy: 1874, 1376
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/ONI
   rotate: false
-  xy: 1516, 328
+  xy: 1392, 1268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Octan
   rotate: false
-  xy: 1732, 328
+  xy: 1608, 1268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Planet Saints
   rotate: false
-  xy: 436, 228
+  xy: 1284, 1160
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Porky Statue
+  rotate: false
+  xy: 1500, 1160
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Recruitment Radio Beacon
+  rotate: false
+  xy: 328, 1132
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Robbie Rotten's Lair
   rotate: false
-  xy: 1300, 220
+  xy: 436, 1024
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Stuntz Track
   rotate: false
-  xy: 328, 120
+  xy: 1300, 1052
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Swamp House
   rotate: false
-  xy: 436, 120
+  xy: 1408, 1052
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Terminator Factory
+  rotate: false
+  xy: 436, 592
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Test Chamber
+  rotate: false
+  xy: 544, 700
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/The Batcave
   rotate: false
-  xy: 976, 112
+  xy: 544, 592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/The Last Stand
   rotate: false
-  xy: 1408, 112
+  xy: 652, 676
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/The Nose
   rotate: false
-  xy: 1516, 112
+  xy: 760, 784
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/The Tops Casino
+  rotate: false
+  xy: 212, 1242
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+BuildingIcons/Torture Chamber
+  rotate: false
+  xy: 976, 944
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ultra-Luxe Casino
+  rotate: false
+  xy: 420, 1456
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
 BuildingIcons/Waluigi Arcade
   rotate: false
-  xy: 976, 4
+  xy: 868, 568
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Waluigi Stadium
   rotate: false
-  xy: 1084, 4
+  xy: 1192, 836
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Wayne Enterprises
   rotate: false
-  xy: 1516, 4
+  xy: 1624, 836
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Warp Pipe
   rotate: false
-  xy: 1408, 4
+  xy: 1516, 836
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/3rd Street Saints
   rotate: false
-  xy: 982, 868
+  xy: 4, 926
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Angel Island
   rotate: false
-  xy: 1198, 868
+  xy: 1048, 1916
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Aperture Science
+  rotate: false
+  xy: 4, 602
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Arstotzka
   rotate: false
-  xy: 1630, 868
+  xy: 4, 494
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Arthurian Britons
   rotate: false
-  xy: 1738, 868
+  xy: 1372, 1916
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Barbie Land
   rotate: false
-  xy: 1090, 760
+  xy: 4, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Battle Kukku Empire
   rotate: false
-  xy: 1198, 760
+  xy: 1588, 1916
   size: 100, 100
   orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Brotherhood of Steel
+  rotate: false
+  xy: 4, 1816
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Bullworth
   rotate: false
-  xy: 1846, 760
+  xy: 420, 1348
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+NationIcons/Caesar's Legion
+  rotate: false
+  xy: 4, 1608
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 NationIcons/Coalition of Ordered Governments
   rotate: false
-  xy: 328, 660
+  xy: 112, 386
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Commonwealth Minutemen
+  rotate: false
+  xy: 112, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Cyberdyne Systems
+  rotate: false
+  xy: 628, 1756
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Dream Land
   rotate: false
-  xy: 1154, 652
+  xy: 844, 1764
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Duloc
+  rotate: false
+  xy: 1384, 1808
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Dunan
   rotate: false
-  xy: 1802, 652
+  xy: 1708, 1808
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Eagleland
   rotate: false
-  xy: 628, 774
+  xy: 420, 1614
   size: 194, 194
   orig: 194, 194
   offset: 0, 0
   index: -1
+NationIcons/Earth Defense Forces
+  rotate: false
+  xy: 1924, 1808
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 NationIcons/Eggman Empire
   rotate: false
-  xy: 736, 608
+  xy: 578, 1506
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Eggman Empire A
   rotate: false
-  xy: 544, 558
+  xy: 686, 1540
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Eggman Empire Prime (2)
   rotate: false
-  xy: 4, 552
+  xy: 952, 1700
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Empire of the Rising Sun
+  rotate: false
+  xy: 1276, 1700
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Fazbear's Fright
   rotate: false
-  xy: 328, 552
+  xy: 1492, 1700
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Freddy Fazbear's Mega Pizzaplex
   rotate: false
-  xy: 436, 552
+  xy: 1816, 1700
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Freddy Fazbear's Pizza
   rotate: false
-  xy: 844, 544
+  xy: 1924, 1700
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Freedom Fighters
   rotate: false
-  xy: 952, 544
+  xy: 844, 1656
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Sonic
   rotate: false
-  xy: 952, 544
+  xy: 844, 1656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Giygas' Army
+  rotate: false
+  xy: 1276, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Gotham City
   rotate: false
-  xy: 1600, 544
+  xy: 1492, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Grove Street Families
   rotate: false
-  xy: 830, 824
+  xy: 788, 1872
   size: 144, 144
   orig: 144, 144
   offset: 0, 0
   index: -1
 NationIcons/House of Mouse
   rotate: false
-  xy: 544, 450
+  xy: 686, 1432
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Hyrule
   rotate: false
-  xy: 220, 444
+  xy: 1010, 1484
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Joker's Gang
   rotate: false
-  xy: 436, 444
+  xy: 1226, 1484
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Koopa Troop
   rotate: false
-  xy: 868, 436
+  xy: 1658, 1484
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Krypton
   rotate: false
-  xy: 1084, 436
+  xy: 1874, 1484
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/LEGO City
   rotate: false
-  xy: 1192, 436
+  xy: 744, 1324
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Land of Fire
   rotate: false
-  xy: 1300, 436
+  xy: 852, 1324
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Land of Oz
   rotate: false
-  xy: 1408, 436
+  xy: 220, 976
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Latveria
   rotate: false
-  xy: 1516, 436
+  xy: 220, 760
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/LazyTown
   rotate: false
-  xy: 1624, 436
+  xy: 220, 652
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/LexCorp
   rotate: false
-  xy: 1732, 436
+  xy: 220, 436
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Los Illuminados
   rotate: false
-  xy: 652, 392
+  xy: 220, 220
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ReligionIcons/Los Illuminados
   rotate: false
-  xy: 652, 392
+  xy: 220, 220
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/McDonaldland
   rotate: false
-  xy: 220, 336
+  xy: 1118, 1376
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/MiSide
   rotate: false
-  xy: 436, 336
+  xy: 1334, 1376
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Moon Kingdom
   rotate: false
-  xy: 868, 328
+  xy: 1550, 1376
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Mushroom Kingdom
   rotate: false
-  xy: 976, 328
+  xy: 1658, 1376
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/New California
+  rotate: false
+  xy: 4, 1400
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationIcons/New Vegas
+  rotate: false
+  xy: 960, 1268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Norsefire UK
   rotate: false
-  xy: 1192, 328
+  xy: 1068, 1268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Penguin's Mob
   rotate: false
-  xy: 4, 228
+  xy: 636, 1216
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Petoria
   rotate: false
-  xy: 220, 228
+  xy: 852, 1216
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Piggy Kingdom
   rotate: false
-  xy: 328, 228
+  xy: 960, 1160
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Porky Empire
+  rotate: false
+  xy: 1392, 1160
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/R'lyeh
   rotate: false
-  xy: 976, 220
+  xy: 1932, 1160
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Rapture
   rotate: false
-  xy: 1084, 220
+  xy: 436, 1132
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Riddler's Gang
   rotate: false
-  xy: 1192, 220
+  xy: 328, 1024
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Robotnik Empire
   rotate: false
-  xy: 1408, 220
+  xy: 436, 916
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Sarasaland
   rotate: false
-  xy: 1624, 220
+  xy: 544, 1108
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Shrek's Swamp
   rotate: false
-  xy: 1840, 220
+  xy: 652, 1000
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Sol Empire
   rotate: false
-  xy: 652, 176
+  xy: 760, 1000
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Springfield
   rotate: false
-  xy: 4, 120
+  xy: 976, 1052
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Starline Empire
   rotate: false
-  xy: 220, 120
+  xy: 1192, 1052
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/The Combine
   rotate: false
-  xy: 1192, 112
+  xy: 760, 892
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/The Covenant
   rotate: false
-  xy: 1300, 112
+  xy: 652, 784
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+NationIcons/The Enclave
+  rotate: false
+  xy: 420, 1816
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+NationIcons/The Institute
+  rotate: false
+  xy: 4, 1192
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
 NationIcons/The Restoration
   rotate: false
-  xy: 1624, 112
+  xy: 760, 676
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/The Wilderness
   rotate: false
-  xy: 1732, 112
+  xy: 652, 568
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Two-Face's Gang
   rotate: false
-  xy: 544, 18
+  xy: 1300, 944
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Umbrella Corporation
   rotate: false
-  xy: 112, 12
+  xy: 1516, 944
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Uncertified
+  rotate: false
+  xy: 1624, 944
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/United Federation
   rotate: false
-  xy: 220, 12
+  xy: 1732, 944
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/United Nations Space Command
   rotate: false
-  xy: 328, 12
+  xy: 1840, 944
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Urzikstan
   rotate: false
-  xy: 420, 768
+  xy: 212, 1400
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 NationIcons/Van der Linde Gang
   rotate: false
-  xy: 760, 4
+  xy: 868, 784
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Waluigi's Island
   rotate: false
-  xy: 1192, 4
+  xy: 1300, 836
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ReligionIcons/Children of the Cathedral
+  rotate: false
+  xy: 112, 818
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ReligionIcons/Codex
+  rotate: false
+  xy: 112, 278
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ReligionIcons/Cthulhu Cult
+  rotate: false
+  xy: 528, 1348
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ReligionIcons/Cult of Mars
+  rotate: false
+  xy: 478, 1240
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ReligionIcons/Followers of the Apocalypse
+  rotate: false
+  xy: 1708, 1700
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ReligionIcons/Order of Dagon
   rotate: false
-  xy: 212, 768
+  xy: 212, 1608
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 ReligionIcons/Unitology
   rotate: false
-  xy: 436, 12
+  xy: 868, 892
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Dream Land Burger
   rotate: false
-  xy: 1262, 652
+  xy: 952, 1808
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Dream Land Cherries
   rotate: false
-  xy: 1370, 652
+  xy: 1060, 1808
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Dream Land Shortcake
   rotate: false
-  xy: 1478, 652
+  xy: 1168, 1808
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/T-Virus
   rotate: false
-  xy: 760, 112
+  xy: 1732, 1052
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Advanced Power Armor
+  rotate: false
+  xy: 940, 1916
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Airship
   rotate: false
-  xy: 1090, 868
+  xy: 4, 818
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Animatronic
   rotate: false
-  xy: 1414, 868
+  xy: 1156, 1916
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Badniks
   rotate: false
-  xy: 982, 760
+  xy: 1480, 1916
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Big Daddy
   rotate: false
-  xy: 1306, 760
+  xy: 4, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Border Guard
   rotate: false
-  xy: 1630, 760
+  xy: 1804, 1916
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Bullet Bill
   rotate: false
-  xy: 1738, 760
+  xy: 1912, 1916
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Centaur
   rotate: false
-  xy: 628, 666
+  xy: 112, 926
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Chumbot
   rotate: false
-  xy: 112, 660
+  xy: 112, 602
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Combat King
+  rotate: false
+  xy: 112, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Deep Typhoon
   rotate: false
-  xy: 4, 768
+  xy: 212, 1816
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Dream Convertible
   rotate: false
-  xy: 1046, 652
+  xy: 730, 1648
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Duloc Guard
+  rotate: false
+  xy: 1492, 1808
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Dummy Mita
   rotate: false
-  xy: 1694, 652
+  xy: 1600, 1808
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Eggrobo
   rotate: false
-  xy: 112, 552
+  xy: 1060, 1700
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Elder
+  rotate: false
+  xy: 1168, 1700
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/F-6t Big Foot
   rotate: false
-  xy: 220, 552
+  xy: 1384, 1700
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Final Starman
+  rotate: false
+  xy: 1600, 1700
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Mega Starman
+  rotate: false
+  xy: 1600, 1700
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Starman
+  rotate: false
+  xy: 1600, 1700
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Fry Cook
   rotate: false
-  xy: 1060, 544
+  xy: 794, 1540
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ganado Cultist
   rotate: false
-  xy: 1168, 544
+  xy: 952, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ganado Villager
   rotate: false
-  xy: 1276, 544
+  xy: 1060, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Giga Trooper
   rotate: false
-  xy: 1384, 544
+  xy: 1168, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Glamrock Animatronic
   rotate: false
-  xy: 1492, 544
+  xy: 1384, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Dictator
   rotate: false
-  xy: 1708, 544
+  xy: 1600, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Villain
   rotate: false
-  xy: 1816, 544
+  xy: 1708, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Guadaña
   rotate: false
-  xy: 1924, 544
+  xy: 1816, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Homie
   rotate: false
-  xy: 652, 500
+  xy: 1924, 1592
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Hunter
   rotate: false
-  xy: 4, 444
+  xy: 794, 1432
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Hylian Soldier
   rotate: false
-  xy: 112, 444
+  xy: 902, 1484
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ink-Blot Mouse
   rotate: false
-  xy: 328, 444
+  xy: 1118, 1484
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/KamiDummy
+  rotate: false
+  xy: 1334, 1484
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/King Oni
+  rotate: false
+  xy: 1442, 1484
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Knight of the Round Table
   rotate: false
-  xy: 760, 436
+  xy: 1550, 1484
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Kukku Cruiser
+  rotate: false
+  xy: 636, 1324
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Laser Musketman
+  rotate: false
+  xy: 220, 868
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Legate
+  rotate: false
+  xy: 220, 544
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Little Sister
   rotate: false
-  xy: 1840, 436
+  xy: 220, 328
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Makeshift Plane
   rotate: false
-  xy: 544, 342
+  xy: 220, 112
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mandíbula
   rotate: false
-  xy: 4, 336
+  xy: 220, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Matilda Knight
   rotate: false
-  xy: 112, 336
+  xy: 1010, 1376
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/ODST
   rotate: false
-  xy: 1300, 328
+  xy: 1176, 1268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/OG
   rotate: false
-  xy: 1408, 328
+  xy: 1284, 1268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ocean Tornado
   rotate: false
-  xy: 1624, 328
+  xy: 1500, 1268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ogre
   rotate: false
-  xy: 1840, 328
+  xy: 1716, 1268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Onyx Guard
   rotate: false
-  xy: 652, 284
+  xy: 1824, 1268
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/PSI User
   rotate: false
-  xy: 544, 234
+  xy: 1932, 1268
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Paladin
+  rotate: false
+  xy: 328, 868
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Petercopter
   rotate: false
-  xy: 112, 228
+  xy: 744, 1216
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Pigmask Soldier
+  rotate: false
+  xy: 1068, 1160
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Pilot Combatant
+  rotate: false
+  xy: 1176, 1160
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Praetorian Guard
+  rotate: false
+  xy: 1608, 1160
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Prefect
   rotate: false
-  xy: 760, 220
+  xy: 1716, 1160
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Presidente
   rotate: false
-  xy: 868, 220
+  xy: 1824, 1160
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Tropico
   rotate: false
-  xy: 868, 220
+  xy: 1824, 1160
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Sage
   rotate: false
-  xy: 1516, 220
+  xy: 436, 808
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Securitron
+  rotate: false
+  xy: 652, 1108
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Sentry Turret
+  rotate: false
+  xy: 760, 1108
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Shoggoth
   rotate: false
-  xy: 1732, 220
+  xy: 436, 700
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Soldier Pig
   rotate: false
-  xy: 544, 126
+  xy: 868, 1052
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Springlock Animatronic
   rotate: false
-  xy: 112, 120
+  xy: 1084, 1052
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/T-800
+  rotate: false
+  xy: 1516, 1052
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/T-Meg
+  rotate: false
+  xy: 1624, 1052
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Tails
   rotate: false
-  xy: 868, 112
+  xy: 1840, 1052
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/The Collector's Machine
   rotate: false
-  xy: 1084, 112
+  xy: 652, 892
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Toad Guard
   rotate: false
-  xy: 1840, 112
+  xy: 760, 568
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Treasure Hunter
   rotate: false
-  xy: 652, 68
+  xy: 1084, 944
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/WarioWare, Inc.
   rotate: false
-  xy: 652, 68
+  xy: 1084, 944
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Tsunami Tank
+  rotate: false
+  xy: 1192, 944
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/U.S.S.
   rotate: false
-  xy: 4, 12
+  xy: 1408, 944
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Vertibird
+  rotate: false
+  xy: 976, 836
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Veteran Ranger
+  rotate: false
+  xy: 868, 676
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Waddle Dee
   rotate: false
-  xy: 868, 4
+  xy: 1084, 836
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Wapiti Warrior
   rotate: false
-  xy: 1300, 4
+  xy: 1408, 836
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Zombie Gang Member
   rotate: false
-  xy: 1624, 4
+  xy: 1732, 836
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Arena Dee
   rotate: false
-  xy: 1954, 830
+  xy: 270, 1184
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Damn Armor
   rotate: false
-  xy: 1954, 772
+  xy: 270, 1126
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/My Armor
   rotate: false
-  xy: 736, 716
+  xy: 4, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Fire
   rotate: false
-  xy: 544, 710
+  xy: 1840, 886
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Fire Active
   rotate: false
-  xy: 544, 710
+  xy: 1840, 886
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Fire Cooldown
   rotate: false
-  xy: 544, 710
+  xy: 1840, 886
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Freeze
   rotate: false
-  xy: 844, 658
+  xy: 1948, 1014
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Freeze Active
   rotate: false
-  xy: 844, 658
+  xy: 1948, 1014
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Freeze Cooldown
   rotate: false
-  xy: 844, 658
+  xy: 1948, 1014
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Shield
   rotate: false
-  xy: 652, 608
+  xy: 62, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Shield Active
   rotate: false
-  xy: 652, 608
+  xy: 62, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Shield Cooldown
   rotate: false
-  xy: 652, 608
+  xy: 62, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Thunder
   rotate: false
-  xy: 760, 550
+  xy: 1948, 956
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Thunder Active
   rotate: false
-  xy: 760, 550
+  xy: 1948, 956
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/PK Thunder Cooldown
   rotate: false
-  xy: 760, 550
+  xy: 1948, 956
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Warp Pipe User
   rotate: false
-  xy: 1948, 486
+  xy: 120, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
