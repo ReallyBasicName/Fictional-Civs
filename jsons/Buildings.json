@@ -214,6 +214,7 @@
 			"Indicates the capital city",
 		]
 	},
+	*/
 	{
 		"name": "Blood Shrine",
 		"uniqueTo": "R'lyeh",
@@ -229,7 +230,6 @@
 			"[+1 Faith] per [4] population [in this city]"
 		]
 	},
-	*/
 	{
 		"name": "The Last Stand",
 		"uniqueTo": "The Wilderness",
@@ -249,6 +249,8 @@
 		"uniqueTo": "Springfield",
 		"replaces": "Colosseum",
 		"maintenance": 1,
+		"food": 2,
+		"culture": 2,
 		"happiness": 2,
 		"hurryCostModifier": 25,
 		"requiredTech": "Construction"
@@ -257,13 +259,16 @@
 		"name": "Springfield Nuclear Plant",
 		"uniqueTo": "Springfield",
 		"replaces": "Nuclear Plant",
-		"production": 5,
+		"gold": 6,
+		"production": 6,
 		"percentStatBonus": {"production": 15},
 		"requiredBuilding": "Factory",
-		"maintenance": 3,
 		"requiredResource": "Uranium",
 		"requiredTech": "Nuclear Fission",
-		"uniques": ["Only available <in cities without a [Solar Plant]>"]
+		"uniques": [
+			"[+5]% Unhappiness from [Population] [in this city]",
+			"Only available <in cities without a [Solar Plant]>"
+		]
 	},
 	*/
 	{
@@ -426,16 +431,16 @@
 			"Provides [3] [Happy Meal]"
 		],
 	},
+	*/
 	{
 		"name": "Our Sky",
 		"uniques": [
 			"Unsellable",
 			"Unbuildable",
 			"Will not be displayed in Civilopedia",
-			"Can carry [1] extra [Air] units <in this city>"
+			"Can carry [2] extra [Air] units <in this city>"
 		],
 	},
-	*/
     {
         "name": "Border Checkpoint",
 		"replaces": "Police Station",
@@ -507,5 +512,177 @@
 		"requiredBuilding": "Theatre",
 		"maintenance": 2,
 		"requiredTech": "Refrigeration"
+	},
+	{
+		"name": "Terminator Factory",
+		"replaces": "Factory",
+		"uniqueTo": "Cyberdyne Systems",
+		"cost": 420,
+		"production": 8,
+		"percentStatBonus": {"production": 10},
+		"specialistSlots": {"Engineer": 2},
+		"requiredBuilding": "Workshop",
+		"maintenance": 3,
+		"hurryCostModifier": 0,
+		"requiredResource": "Coal",
+		"requiredTech": "Industrialization"
+		"uniques": [
+			"[+20]% Production when constructing [T-800] units [in this city]",
+			"[+20]% Production when constructing [T-Meg] units [in this city]"
+		],
+	},
+	{
+		"name": "Torture Chamber",
+		"replaces": "Courthouse",
+		"uniqueTo": "Duloc",
+		"maintenance": 2,
+		"hurryCostModifier": 50,
+		"requiredTech": "Mathematics"
+		"uniques": [
+			"[+25]% [Science] [in this city]",
+			"[+25]% [Production] [in this city]",
+			"Removes extra unhappiness from annexed cities",
+			"Can only be built <in [Annexed] cities>"],
+	},
+	{
+		"name": "Test Chamber",
+		"replaces": "Research Lab",
+		"uniqueTo": "Aperture Science",
+		"science": 4,
+		"percentStatBonus": {"science": 100},
+		"specialistSlots": {"Scientist": 1},
+		"requiredBuilding": "Public School",
+		"maintenance": 6,
+		"requiredTech": "Plastics"
+	},
+	{
+		"name": "Porky Statue",
+		"replaces": "Monument",
+		"uniqueTo": "Porky Empire",
+		"culture": 2,
+		"production": 1,
+		"cost": 40,
+		"hurryCostModifier": 40,
+		"maintenance": 1,
+		"uniques": [
+			"[+1 Culture] <in this city> <with a garrison>",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Recruitment Radio Beacon",
+		"replaces": "Broadcast Tower",
+		"uniqueTo": "Commonwealth Minutemen",
+		"culture": 3,
+		"happiness": 1,
+		"percentStatBonus": {"culture": 33},
+		"requiredBuilding": "Museum",
+		"maintenance": 3,
+		"requiredTech": "Radio",
+		"uniques": [
+			"Unsellable",
+			"[+1] population [in this city]",
+			"Destroyed when the city is captured"
+		]
+	},
+	{
+		"name": "Casino",
+		"replaces": "Stock Exchange",
+		"uniqueTo": "New Vegas",
+		"gold": 5,
+		"percentStatBonus": {"gold": 40},
+		"specialistSlots": {"Merchant": 2},
+		"hurryCostModifier": 15,
+		"requiredBuilding": "Bank",
+		"requiredTech": "Electricity"
+		"uniques": [
+			"Comment [Allows unique casino wonders to be built]"
+		]
+		"civilopediaText": [
+			{
+			"text": "Lucky 38 Casino",
+			"link": "Building/Lucky 38 Casino",
+			}
+			{
+			"text": "Gomorrah Casino",
+			"link": "Building/Gomorrah Casino",
+			}
+			{
+			"text": "The Tops Casino",
+			"link": "Building/The Tops Casino",
+			}
+			{
+			"text": "Ultra-Luxe Casino",
+			"link": "Building/Ultra-Luxe Casino",
+			}
+		],
+	},
+	{
+		"name": "Lucky 38 Casino",
+		"uniqueTo": "New Vegas",
+		"isWonder": true,
+		"gold": 2,
+		"culture": 2,
+		"hurryCostModifier": 15,
+		"requiredBuilding": "Casino"
+		"requiredTech": "Electricity"
+		"uniques": [
+			"[+10]% [Science] <in this city>"
+			"[+10]% [Production] <in this city>"
+		]
+	},
+	{
+		"name": "Gomorrah Casino",
+		"uniqueTo": "New Vegas",
+		"isWonder": true,
+		"gold": 2,
+		"culture": 2,
+		"happiness": 2,
+		"hurryCostModifier": 15,
+		"requiredBuilding": "Casino"
+		"requiredTech": "Electricity"
+		"uniques": [
+			"[+20]% [Happiness] <in this city>"
+		]
+	},
+	{
+		"name": "The Tops Casino",
+		"uniqueTo": "New Vegas",
+		"isWonder": true,
+		"gold": 2,
+		"culture": 2,
+		"hurryCostModifier": 15,
+		"requiredBuilding": "Casino"
+		"requiredTech": "Electricity"
+		"uniques": [
+			"[+25]% [Gold] <in this city>"
+		]
+	},
+	{
+		"name": "Ultra-Luxe Casino",
+		"uniqueTo": "New Vegas",
+		"isWonder": true,
+		"gold": 2,
+		"culture": 2,
+		"hurryCostModifier": 15,
+		"requiredBuilding": "Casino"
+		"requiredTech": "Electricity"
+		"uniques": [
+			"[+20]% [Culture] <in this city>"
+		]
+	},
+	{
+		"name": "NCR Embassy",
+		"replaces": "Courthouse",
+		"uniqueTo": "New California",
+		"culture": 1,
+		"maintenance": 2,
+		"hurryCostModifier": 50,
+		"requiredTech": "Mathematics"
+		"uniques": [
+			"[+1 Culture] <after discovering [Radio]>",
+			"Removes extra unhappiness from annexed cities",
+			"Can only be built <in [Annexed] cities>"
+		],
 	},
 ]

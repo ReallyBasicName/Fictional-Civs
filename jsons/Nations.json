@@ -226,6 +226,62 @@
 		]
 	},
 	{
+		"name": "Duloc",
+		"leaderName": "Farquaad",
+		"adjective": ["Duloc"],
+		"startBias": ["Plains"],
+		"preferredVictoryType": "Domination",
+		"personality": "Farquaad",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "Prepare for war!",
+		"attacked": "You shall regret this!",
+		"defeated": "The victory is yours.",
+        "introduction": "Welcome, mighty leader.",
+		
+		"neutralHello": "Greetings.",
+		"hateHello": "What do you want?",
+		"denounced": "",
+		"neutralDenouncing": "",
+		"hateDenouncing": "",
+		
+		"tradeRequest": "Better hurry, I may change my mind.",
+		"declaringFriendship": "",
+		"neutralRejectingDemand": "",
+		"hateRejectingDemand": "",
+		"acceptingDemand": "",
+		
+		"outerColor": [90, 73, 245],
+		"innerColor": [255, 255, 255],
+		
+		"uniqueName": "Duloc, the Perfect Place",
+		"uniques": [
+			"[+100]% [Iron] resource production",
+			"[+100]% [Horses] resource production",
+			"[-33]% maintenance costs <for [Land] units>",
+			"[+10]% Unhappiness from [Population] [in all cities]"
+		],
+		"cities": [
+			"Castle Duloc", "North Duloc", "South Duloc", "East Duloc", "West Duloc",
+			"Duloc Barracks", "Duloc Cathedral", "Duloc Forge", "Duloc Tavern", "Duloc Stadium"
+		]
+		"spyNames": [
+			"Thelonius",
+			"Farquaad Mascot",
+			"Duloc Vendor",
+			"Duloc Architect",
+			"Duloc Civilian",
+			"Duloc Noble",
+			"Duloc Dancer",
+			"Duloc Captain",
+			"Duloc Farmer",
+			"Duloc Priest"
+		]
+	},
+	{
 		"name": "Hyrule",
 		"leaderName": "Zelda",
 		"adjective": ["Hylian"],
@@ -1358,7 +1414,6 @@
 			"Marine"
 		]
 	},
-	/*
 	{
 		"name": "Battle Kukku Empire",
 		"leaderName": "Great Battle Kukku",
@@ -1388,7 +1443,7 @@
 		
 		"uniqueName": "Rightful Owners of the Skies",
 		"uniques": [
-			"Comment [Can carry 1 extra Air unit in all cities]",
+			"Comment [Can carry 2 extra Air units in all cities]",
 			"Gain a free [Our Sky] [in all cities] <hidden from users>"
 			"[-25]% maintenance costs <for [Air] units>",
 			"[+20]% Production when constructing [Fighter] units [in all cities]"
@@ -1410,6 +1465,7 @@
 			"Mecha Golem"
 		]
 	},
+	/*
 	{
 		"name": "Freedom Fighters",
 		"leaderName": "Sonic",
@@ -2034,52 +2090,6 @@
 		]
 	},
 	{
-		"name": "Krypton",
-		"leaderName": "Jor-El",
-		"adjective": ["Kryptonian"],
-		"startBias": ["None"],
-		"preferredVictoryType": "Scientific",
-		//"personality": "Jor-El",
-		//"favoredReligion": "",
-		
-		"startIntroPart1": "",
-		"startIntroPart2": "",
-		
-		"declaringWar": "",
-		"attacked": "",
-		"defeated": "",
-		"introduction": "",
-		
-		"neutralHello": "",
-		"hateHello": "",
-		"denounced": "",
-		
-		"tradeRequest": "",
-		"declaringFriendship": "",
-		
-		"outerColor": [90, 125, 38],
-		"innerColor": [201, 246, 107],
-		
-		"uniqueName": "Children of Krypton",
-		"uniques": [
-		],
-		"cities": [
-			"Kryptonopolis", "Kandor", "Xan City", "Argo City", "Wizard City"
-		]
-		"spyNames": [
-			"Kal-El",
-			"Lara Lor-Van",
-			"Kara Zor-El",
-			"Zor-El",
-			"Zod",
-			"Jax-Ur",
-			"Non",
-			"Ursa",
-			"Pir-El",
-			"Val-El"
-		]
-	},
-	{
 		"name": "Land of Fire",
 		"leaderName": "Fire Daimyō",
 		"adjective": ["Fire"],
@@ -2236,7 +2246,6 @@
 			"Billy The Piglet", 
 		]
 	},
-	/*
 	{
 		"name": "R'lyeh",
 		"leaderName": "Cthulhu",
@@ -2244,7 +2253,7 @@
 		"startBias": ["Ocean"],
 		"preferredVictoryType": "Domination",
 		//"personality": "Cthulhu",
-		//"favoredReligion": "Cthulhu Cult",
+		"favoredReligion": "Cthulhu Cult",
 		
 		"startIntroPart1": "",
 		"startIntroPart2": "",
@@ -2269,6 +2278,7 @@
 			"Enables embarkation for land units",
 			"Enables [all] units to enter ocean tiles",
 			"[+100]% Yield from every [Holy site]",
+			"[+1 Science] [in capital] <for every [3] [[Faith] Per Turn]>"
 		],
 		"cities": [
 			"R'lyeh", "Leng", "Tsang", "Nameless City", "Irem",
@@ -2288,7 +2298,6 @@
 			"Leviathan"
 		]
 	},
-	*/
 	{
 		"name": "The Wilderness",
 		"leaderName": "The Collector",
@@ -2595,6 +2604,119 @@
 			"Duster",
 			"Boney",
 			"King"
+		]
+	},
+	/*
+	{
+		"name": "Giygas' Army",
+		"leaderName": "Giegue",
+		"adjective": ["Giygas'"],
+		//"startBias": [""],
+		"preferredVictoryType": "Domination",
+		//"personality": "",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "...go... b... a... c...k...",
+		"attacked": "...It hurts, ...it hurts...",
+		"defeated": "You, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you, you....",
+        "introduction": "....You...",
+		
+		"neutralHello": "I feel... g... o... o... d...",
+		"hateHello": "...I’m so sad...",
+		"denounced": "S... t... o... p...",
+		"neutralDenouncing": "",
+		"hateDenouncing": "",
+		
+		"tradeRequest": "Please just...",
+		"declaringFriendship": "...friends...",
+		"neutralRejectingDemand": "",
+		"hateRejectingDemand": "It’s not right... not right... not right...",
+		"acceptingDemand": "",
+		
+		"outerColor": [88, 208, 216],
+		"innerColor": [120, 48, 80],
+		
+		"uniqueName": "Giygas Strikes Back",
+		"uniques": [
+			"[-30]% Strength <for [{Hostile} {Land}] units> <when fighting in [your] tiles>"
+		],
+		"cities": [
+			"The Lair", "The Place", "Time Forgotten Cliff", "Holy Moly Mountain", "Mt. Itoi",
+			"Podunk", "Planet Mook", "Itoi Underground", "Starmen Base", "Mothership"
+		]
+		"spyNames": [
+			"Pokey Minch",
+			"Geldegarde Monotoli",
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
+		]
+	},
+	*/
+	{
+		"name": "Porky Empire",
+		"leaderName": "Porky Minch",
+		"adjective": ["Pigmask"],
+		"startBias": ["None"],
+		"preferredVictoryType": "Domination",
+		//"personality": "",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "Prepare for war!",
+		"attacked": "You shall regret this!",
+		"defeated": "The victory is yours.",
+        "introduction": "Welcome, mighty leader.",
+		
+		"neutralHello": "Greetings.",
+		"hateHello": "What do you want?",
+		"denounced": "",
+		"neutralDenouncing": "",
+		"hateDenouncing": "",
+		
+		"tradeRequest": "Better hurry, I may change my mind.",
+		"declaringFriendship": "",
+		"neutralRejectingDemand": "",
+		"hateRejectingDemand": "",
+		"acceptingDemand": "",
+		
+		"outerColor": [66, 52, 90],
+		"innerColor": [217, 124, 165],
+		
+		"uniqueName": "Absolutely Safe Empire",
+		"uniques": [
+			"[-15]% maintenance costs <for [Military] units>",
+			"[+1 Happiness] [in all cities] <with a garrison>",
+			"Comment [-10% [Science] in all cities without a garrison]",
+			"[+15]% Production when constructing [Military] units [in all cities]",
+			"[-10]% [Science] [in all cities] <hidden from users>",
+			"[+10]% [Science] [in all cities] <with a garrison> <hidden from users>"
+		],
+		"cities": [
+			"New Pork City", "Tazmily", "Magypsy Village", "New Onett", "Porkside",
+			"Mother's Pork", "Porky's Playroom", "Pokeytown", "", ""
+		]
+		"spyNames": [
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			"",
+			""
 		]
 	},
 	{
@@ -3226,7 +3348,7 @@
 			"", "", "", "", "",
 			"", "", "", "", "",
 			"", "", "", "", ""
-		]
+		],
 		"spyNames": [
 			"Spice",
 			"Sugar",
@@ -3238,6 +3360,57 @@
 			"Mo",
 			"Abner",
 			"Karp"
+		]
+	},
+	*/
+	/*
+	{
+		"name": "Krypton",
+		"leaderName": "Jor-El",
+		"adjective": ["Kryptonian"],
+		"startBias": ["None"],
+		"preferredVictoryType": "Scientific",
+		//"personality": "Jor-El",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "",
+		
+		"neutralHello": "",
+		"hateHello": "",
+		"denounced": "",
+		
+		"tradeRequest": "",
+		"declaringFriendship": "",
+		
+		"outerColor": [90, 125, 38],
+		"innerColor": [201, 246, 107],
+		
+		"uniqueName": "Children of Krypton",
+		"uniques": [
+			"[+1 Science] per [4] population [in all cities]",
+			"No defensive terrain penalty <for [Military] units>",
+			"[+15]% Strength <in [Foreign Land] tiles> <for [Military] units>"
+		],
+		"cities": [
+			"Kryptonopolis", "Kandor", "Xan City", "Argo City", "Wizard City"
+		],
+		"spyNames": [
+			"Kal-El",
+			"Lara Lor-Van",
+			"Kara Zor-El",
+			"Zor-El",
+			"Zod",
+			"Jax-Ur",
+			"Non",
+			"Ursa",
+			"Pir-El",
+			"Val-El"
 		]
 	},
 	{
@@ -3269,15 +3442,20 @@
 		"hateRejectingDemand": "",
 		"acceptingDemand": "",
 		
-		"outerColor": [140, 198, 63],
-		"innerColor": [0, 0, 0],
+		"outerColor": [33, 115, 63],
+		"innerColor": [225, 219, 69],
 		
-		"uniqueName": "",
+		"uniqueName": "Let's Build a Better Tomorrow, Today",
 		"uniques": [
+			"[Gold] cost of purchasing [all] buildings [-15]%",
+			"Earn [50]% of killed [{Major} {Military}] unit's [Strength] as [Science]",
+			"Comment [Gain 1 [Kryptonian DNA] upon defeating a [Krypton] unit with 10% chance] <Civilopedia link [Resources/Kryptonian DNA]>",
+			"[Military] units gain the [Kryptonian DNA Harvester] promotion <hidden from users>",
 		],
 		"cities": [
-			""
-		]
+			"Metropolis", "Los Angeles", "Denver", "Houston", "New Orleans",
+			"Chicago", "Gotham City", "Boston", "Singapore", "Hong Kong"
+		],
 		"spyNames": [
 			"Mercy Graves",
 			"Hope Taya",
@@ -3291,6 +3469,8 @@
 			"Sydney Happersen"
 		]
 	},
+	*/
+	/*
 	{
 		"name": "Moon Kingdom",
 		"leaderName": "Usagi Tsukino",
@@ -3373,8 +3553,8 @@
 		"hateRejectingDemand": "",
 		"acceptingDemand": "",
 		
-		"outerColor": [218, 66, 25],
-		"innerColor": [184, 210, 225],
+		"outerColor": [207, 63, 24],
+		"innerColor": [187, 212, 226],
 		
 		"uniqueName": "HEY!!!",
 		"uniques": [
@@ -3399,9 +3579,698 @@
 			"Freya McCloud"
 		]
 	},
+	{
+		"name": "Cyberdyne Systems",
+		"leaderName": "Skynet",
+		"adjective": ["Skynet"],
+		"startBias": ["None"],
+		"preferredVictoryType": "Domination",
+		//"personality": "Skynet",
+		//"favoredReligion": "None",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "",
+		"attacked": "It’s in your nature to destroy yourselves.",
+		"defeated": "",
+        "introduction": "",
+		
+		"neutralHello": "",
+		"hateHello": "Judgment Day is inevitable.",
+		"denounced": "",
+		"neutralDenouncing": "",
+		"hateDenouncing": "",
+		
+		"tradeRequest": "",
+		"declaringFriendship": "",
+		"neutralRejectingDemand": "",
+		"hateRejectingDemand": "",
+		"acceptingDemand": "",
+		
+		"outerColor": [49, 52, 76],
+		"innerColor": [157, 158, 205],
+		
+		"uniqueName": "Judgement Day",
+		"uniques": [
+			"[+2] Range <for [Nuclear Weapon] units>",
+			"Gain an extra spy <upon entering the [Renaissance era]>",
+			"Receive a tech boost when scientific buildings/wonders are built in capital"
+		],
+		"cities": [
+			"Los Angeles", "Sunnyvale", "San Francisco", "Cheyenne Mountain"
+		]
+		"spyNames": [
+			"T-1000",
+			"T-X",
+			"T-5000",
+			"T-3000",
+			"Cromartie",
+			"Vick Chamberlain",
+			"Carter",
+			"Carl Greenway",
+			"Bedell Terminator",
+			"Rosie"
+		]
+	},
+	{
+		"name": "Aperture Science",
+		"leaderName": "GLaDOS",
+		"adjective": ["Aperture Science"],
+		"startBias": ["Hill"],
+		"preferredVictoryType": "Scientific",
+		"personality": "GLaDOS",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "Your entire life has been a mathematical error... a mathematical error I'm about to correct!",
+		"attacked": "I'm afraid you’re about to become the immediate past president of the being alive club.",
+		"defeated": "Despite Your Violent Behavior, The Only Thing You’ve Managed To Break So Far Is My Heart.",
+        "introduction": "Welcome, mighty leader.",
+		
+		"neutralHello": "Greetings.",
+		"hateHello": "What do you want?",
+		"denounced": "Science has now validated your birth mother's decision to abandon you on a doorstep.",
+		"neutralDenouncing": "Here come the test results: 'you are a horrible person.' That’s what it says, 'a horrible person.' we weren’t even testing for that.",
+		"hateDenouncing": "'Hellooooooooo!' That's you! That's how dumb you sound! You've been wrong about every single thing you've ever done. You're not smart. You're not a scientist. You're not a doctor. You're not even a full-time employee! Where did your life go so wrong?",
+		
+		"tradeRequest": "Better hurry, I may change my mind.",
+		"declaringFriendship": "",
+		"neutralRejectingDemand": "",
+		"hateRejectingDemand": "",
+		"acceptingDemand": "",
+		
+		"outerColor": [222, 235, 253],
+		"innerColor": [70, 74, 77],
+		
+		"uniqueName": "For Science",
+		"uniques": [
+			"Nullifies [Faith] [in all cities]",
+			"[+100]% [Science] [in all cities]",
+			"[+100]% Unhappiness from [Population] [in all cities]"
+		],
+		"cities": [
+			"Central AI Chamber", "Aperture Science Enrichment Center", "Aperture Science Innovators", "Aperture Laboratories", "Cleveland Enrichment Centre",
+			"Aperture Rebuilt", "Subject Containment Centre One", "Subject Containment Centre Two", "Bird Containment Centre", "Aperture Science Extended Relaxation Center",
+			"Neurotoxin Generator", "Employee Daycare Center", "Incinerator Room", "Human Vault", "Borealis"
+		]
+		"spyNames": [
+			"ATLAS",
+			"P-Body",
+			"Chell",
+			"Party Associate",
+			"Eva",
+			"Cave Johnson",
+			"Henry",
+			"S.J. Nye",
+			"Lazarus Grey",
+			"Mel"
+		]
+	},
 	
-	//City-States
+	{
+		"name": "Earth Defense Forces",
+		"leaderName": "Duke Nukem",
+		"adjective": ["Earth Defense Forces"],
+		"startBias": ["None"],
+		"preferredVictoryType": "Domination",
+		"personality": "Duke Nukem",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "Oh yeah, it's ass-kicking time!",
+		"attacked": "Looks like you're... Fucked.",
+		"defeated": "",
+		"introduction": "",
+		
+		"neutralHello": "",
+		"hateHello": "",
+		"denounced": "Wow, that's a lotta words... Too bad I'm not reading 'em.",
+		
+		"tradeRequest": "",
+		"declaringFriendship": "",
+		
+		"outerColor": [78, 76, 120],
+		"innerColor": [215, 180, 30],
+		
+		"uniqueName": "Come Get Some",
+		"uniques": [
+			"[+33]% Strength <for [Military] units> <when above [99] HP>"
+		],
+		"cities": [
+			"Spaceport", "Tiberius Station", "Area 51", "Las Vegas", "Neo Los Angeles",
+			"Shrapnel City", "Duke Cave"
+		]
+		"spyNames": [
+			"General Graves",
+			"Jenny",
+			"Bombshell",
+			"Dylan",
+			"Dr. Valencia",
+			"Mary",
+			"Kate",
+			"Kitty"
+			"Sgt. Peppa",
+			"Miso Ho'ney"
+		]
+	},
+	{
+		"name": "Brotherhood of Steel",
+		"leaderName": "Roger Maxson",
+		"adjective": ["Brotherhood"],
+		"startBias": ["None"],
+		"preferredVictoryType": "Scientific",
+		"personality": "Roger Maxson",
+		"favoredReligion": "Codex",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "What we need is... purpose. We cannot look to you for that purpose. We have to build our own.",
+		"attacked": "Damn you all to Hell.",
+		"defeated": "Damn you... You may have bested me here, but the Brotherhood still has bunkers hidden everywhere, right under your nose... We'll be back.",
+		"introduction": "A wastelander, huh? It's been a few years since the Paladins last let one through, and they told me I should meet this one. I'm Roger Maxson, High Elder of the Brotherhood of Steel, pleased to meet your acquaintance. So, who are you, and what do you have for us?",
+		
+		"neutralHello": "Hail.",
+		"hateHello": "Words have power. They build identity. They take on a meaning if you keep using them, even if it didn't exist to begin with.",
+		"denounced": "Are you out of your god-damned mind?",
+		
+		"tradeRequest": "This would help us in our efforts. Please, help your fellow man with this.",
+		"declaringFriendship": "Tonight, let us forge together something we can be proud of.",
+		
+		
+		"outerColor": [215,123,0],
+		"innerColor": [255,255,255],
+		//"style": "",
+		
+		"uniqueName": "Scribes of the Codex",
+		"uniques": [
+			"[Settler] units gain the [Without Borders] promotion",
+			"[Scout] units gain the [Without Borders] promotion",
+			"[Great Scientist] is earned [50]% faster",
+			"Cannot build [Atomic Bomb] units",
+			"Cannot build [Nuclear Missile] units",
+			"Cannot build [Giant Death Robot] units"
+		],
+		"cities": [
+			"Lost Hills", "Hidden Valley", "The Citadel", "Fort Defiance", "Arlington", 
+			"Cambridge", "Chicago", "Boston", "Buena Vista", "Mariposa",
+			"Fort Independence", "Fort Worth", "Great Bend", "Fort Williamette", "Camp Venture", 
+			"Dirt Haven", "Osceolla", "Peoria", "Quincy"
+		],
+		"spyNames": [
+			"Rhombus", 
+			"Klotz", 
+			"Sarah", 
+			"Danse", 
+			"Veronica", 
+			"Hardin", 
+			"Ramos", 
+			"Cabbot", 
+			"Dusk", 
+			"Christine"
+		]
+	},
+	{
+		"name": "Caesar's Legion",
+		"leaderName": "Caesar",
+		"adjective": ["Legion"],
+		"startBias": ["Desert"],
+		"preferredVictoryType": "Domination",
+		"personality": "Caesar",
+		"favoredReligion": "Cult of Mars",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "Losers don't matter in the history books. You're just another footnote.",
+		"attacked": "I warned you about the price of disobedience. I guess you weren't listening.",
+		"defeated": "You may have bested my Legatus, but I and my guards shall fight unto death! Praetorians, on me!",
+		"introduction": "So, you're the foreign leader my scouts have been telling me so much about. I assume you don't know who I am, or else you'd be kneeling already. I am Caesar, the Son of Mars and Conqueror of 86 Tribes. Kneel.",
+		
+		"neutralHello": "Ave.",
+		"hateHello": "Now is the time to confess your crimes. Soon there will be no more forgiveness.",
+		"denounced": "Mark my words, you piece of shit. This is the last time you will ever refuse to perform an order I've given you.",
+		
+		"tradeRequest": "There are rewards for doing as I command. Today, I present you with this.",
+		//"declaringFriendship": "It will be valuable to have you as an ally to the Legion, make sure to help the Legion when the time comes.",
+		"declaringFriendship": "I want to offer you an alliance with my Legion. My terms are simple: target my enemies when I assault them... and you can keep your freedom.",
+
+		"outerColor": [161, 29, 32],
+		"innerColor": [255,180,18],
+		//"style": "Legion",
+		
+		"uniqueName": "Conqueror of 86 Tribes",
+		"uniques": [
+			"[+1 Production, +1 Happiness] [in all cities] <when at war>",
+			"[+15]% [Production] [in capital] <for [5] turns> <upon conquering a city>",
+			"When conquering an encampment, earn [25] Gold and recruit a Barbarian unit <with [25]% chance>",
+			"Cannot build [Giant Death Robot] units <for [AI player] Civilizations> <hidden from users>"
+		],
+		"cities": [
+			"Flagstaff", "Fortification Hill", "Two Sun", "Denver", "Phoenix",
+			"Dry Wells", "Cottonwood Cove", "Syracuse", "Malpais", "Nelson",
+			"Nipton", "Spanish Fork", "Yuma", "Willow Beach", "Bullhead City",
+			"Circle Junction", "The Res", "Twin Mothers", "Buena Vista", "Fort Abandon",
+			"Techatticup"
+		],
+        "spyNames": [
+			"Alerio",
+			"Aurelius",
+			"Dead Sea",
+			"Gabban",
+			"Hostillius",
+			"Karl",
+			"Lucius",
+			"Picus",
+			"Ulysses",
+			"Vulpes"
+		]
+	},
+	{
+		"name": "Commonwealth Minutemen",
+		"leaderName": "Preston Garvey",
+		"adjective": ["Minutemen"],
+		"startBias": ["Hill"],
+		"preferredVictoryType": "Diplomatic",
+		"personality": "Preston Garvey",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "I can't stand by while you murder innocent people.",
+		"attacked": "Just like that, huh? You come this far, then condemn these poor people to die? All right. Have it your way.",
+		"defeated": "This is a dark day... but the Minutemen will bounce back. We always do.",
+		"introduction": "I don't know who you are, but welcome to the Commonwealth. We're the Minutemen, and so long as you leave the good people of the Commonwealth in peace, we can get along.",
+		
+		"neutralHello": "Carry on.",
+		"hateHello": "Yeah, I'm ticked off at you. And you know why.",
+		"denounced": "You've made your choice. Now we all have to live with it.",
+		
+		"tradeRequest": "One day maybe we can put this all back together. Every settlement we help is another step closer to that day.",
+		"declaringFriendship": "When we first met, I admit, I had my doubts about you. But you've done nothing but impress me. You're just who the Commonwealth needs to bring us back from the brink. What do you say?",
+		
+		"outerColor": [78, 109, 142],
+		"innerColor": [255, 255, 255],
+		//"style": "",
+		
+		"uniqueName": "United We Stand",
+		"uniques": [
+			"City-State territory always counts as friendly territory",
+			"Gifts of Gold to City-States generate [+25]% more Influence",
+			"Resting point for Influence with City-States is increased by [15]"
+			]
+		"cities": [
+			"The Castle", "Sanctuary Hills", "Tenpines Bluff", "Oberland Station", "Abernathy Farm",
+			"Greygarden", "Quincy", "The Slog", "Finch Farm", "Nordhagen Beach",
+			"Concord", "County Crossing", "Somerville Place", "Greentop Nursery", "Jamaica Plain",
+			"Spectacle Island", "Hangman's Alley", "Covenant", "Outpost Zimonja", "Murkwater",
+			"Bunker Hill", "Taffington", "Diamond City"
+		]
+        "spyNames": [
+			"Sarge",
+			"Becker",
+			"McGann",
+			"Shaw",
+			"Hollis",
+			"Nate",
+			"Nora",
+			"Sturges",
+			"Savoldi",
+			"Mama Murphy"
+		]
+	},
+	{
+		"name": "The Enclave",
+		"leaderName": "Dick Richardson",
+		"adjective": ["Enclave"],
+		"startBias": ["Coast"],
+		"preferredVictoryType": "Domination",
+		"personality": "Dick Richardson",
+		"favoredReligion": "Christianity",
+		
+		"startIntroPart1": "Did you know, there are those amongst us who would shatter our hopes for peace, order, and security? These radical malcontents don't care about you. They don't care about America! All they care about is fulfilling their own selfish desires. Let's take a tally of these agitators, shall we? There are, of course, the raiders. Those anarchistic ruffians who roam the wastes, preying on any and all, stealing, murdering. The so-called 'Brotherhood of Steel.' Now, don't be fooled by their pseudo-knightly nonsense or supposed connections to the United States Army. These... power-armored boy scouts are nothing more than common criminals with access to some antiquated technology. Criminals who have had the audacity to claim this country's most important military installation, the Pentagon, as their own personal clubhouse! And don't be fooled, America. Those who have left the Brotherhood of Steel, branded Outcasts, are just as dangerous; even more so, being in exile. And what about the slavers of Paradise Falls? The frighteningly irradiated ghouls of Underworld? And last but not least, the hideously mutated super mutants that have completely overrun the entire downtown D.C. area.",
+		"startIntroPart2": "Lawlessness, terror, murder. They're all around us, I know. I know. But not for long, sweet America. Not for long. Oh no. The Enclave will restore peace, order, and prosperity to this great nation. And those who oppose us will be... removed. Forever.",
+		
+		"declaringWar": "I don't think this tired old planet's big enough for two top dogs. If it's us or you.... Well, I'm going to choose us."
+		"attacked": "HA! You don't really expect that to work do you?"
+		"defeated": "This isn't over. Humanity will prevail.",
+		"introduction": "Hello there. I'm President Richardson, and I'm damn proud to meet you. I'm very curious to hear from a genuine mutant what life's like in that radioactive hell of yours.",
+		
+		"neutralHello": "And who do you think you are barging into my office?"
+		"hateHello": "Oh, guards! There's an idiot in my office..."
+		"denounced": "Do you really think you can intimidate the President of the United States?",
+		
+		"tradeRequest": "I'm sure we can work something out. What's on your mind?"
+		"declaringFriendship": "Part of the president's job is to make the tough decisions. In fact, there may even be some unforeseen benefits in this. Now do your country a service and help us.",
+
+		"outerColor": [255, 255, 255],
+		"innerColor": [0, 0, 0],
+		"style": "Military",
+		"uniqueName": "Semper Fi",
+		//"uniqueText": "",
+		"uniques": [
+			"Comment [[+100]% Range for [Missile] units]",
+			"Comment [Military buildings provide [+2 Science]]",
+			"[+2 Science] from every [Barracks] <hidden from users>",
+			"[+2 Science] from every [Armory] <hidden from users>",
+			"[+2 Science] from every [Military Academy] <hidden from users>",
+			"[+2 Science] from every [Heroic Epic] <hidden from users>",
+			"[+8] Range <for [Guided Missile] units> <hidden from users>",
+			"[+10] Range <for [Atomic Bomb] units> <hidden from users>",
+			"[+12] Range <for [Nuclear Missile] units> <hidden from users>"
+		],
+		"cities": [
+			"Navarro", "Control Station ENCLAVE", "Raven Rock", "Washington", "Chicago", 
+			"Adams AFB", "Mariposa", "Rockland", "Fort Constantine", "Old Olney", 
+			"Wheaton", "Camp RHO", "Remnants Bunker", "Crater Camp", "Springvale", 
+			"Fairfax", "Seward Square", "Arroyo", "Klamath", "Silver Peak"
+		]
+        "spyNames": [
+			"Kreger", 
+			"Moreno", 
+			"Gannon", 
+			"Johnson", 
+			"Henry", 
+			"Dornan", 
+			"Curling", 
+			"Autumn", 
+			"Whitman",
+			"Augustus"
+		]
+	},
 	/*
+	{
+		"name": "The Institute",
+		"leaderName": "Father",
+		"adjective": ["Institute"],
+		"startBias": ["Avoid [Tundra]"],
+		"preferredVictoryType": "Scientific",
+		"personality": "Father",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"introduction": "Hello, I am Father to the Institute. It follows my lead, and thus for now, you must as well. Will you trust me?",
+		
+		"neutralHello": "Hello, I hope your time in the Institute has been enjoyable.",
+		"hateHello": "I need you to think very carefully about what you're saying.",
+		"denounced": "I'm disappointed, but not entirely surprised. I expected a certain degree of resentment from you.",
+		
+		"tradeRequest": "",
+		"declaringFriendship": "",
+		
+		"outerColor": [255, 255, 255],
+		"innerColor": [207, 102, 52],
+		"style": "",
+		"uniqueName": "Mankind - Redefined",
+		"uniques": [
+			"Cannot build [Settler] units",
+			"[Great Scientist] is earned [50]% faster",
+			"Comment [Non-[Great Scientist] Great People are earned [50]% slower]"
+			"[+5 Science] [in capital] <after discovering [Writing]>",
+			"[+12 Science] [in capital] <after discovering [Education]>",
+			"[+25 Science] [in capital] <after discovering [Scientific Theory]>",
+			"[Great Artist] is earned [-50]% faster <hidden from users>",
+			"[Great Engineer] is earned [-50]% faster <hidden from users>",
+			"[Great General] is earned [-50]% faster <hidden from users>",
+			"[Great Merchant] is earned [-50]% faster <hidden from users>",
+			"[Great Prophet] is earned [-50]% faster <hidden from users>"
+		]
+		"cities": [
+			"The Institute"
+		]
+        "spyNames": [
+			"X4-18", 
+			"X6-88", 
+			"X9-27", 
+			"Z2-47", 
+			"X1-02", 
+			"X1-91", 
+			"X3-24", 
+			"X5-76", 
+			"X6-55",
+			"X7-55"
+		]
+	},
+	*/
+	{
+		"name": "New California",
+		"leaderName": "Tandi",
+		"adjective": ["New Californian"],
+		"startBias": ["Desert"],
+		"preferredVictoryType": "Diplomatic",
+		"personality": "Tandi",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "",
+		"attacked": "Hell and thunder... Your choice.",
+		"defeated": "I can't believe this is actually happening... but I'm not about to surrender to the likes of you! Not yet!",
+		"introduction": "Hi! I can tell you're not from around here, so welcome to Shady Sands! Oh... you're from further away than that, huh? Well... welcome to the New California Republic!",
+		
+		"neutralHello": "Hi!",
+		"hateHello": "Boys, get this glob of brahmin spit out of my office! Time for you to head on out stranger.",
+		"denounced": "",
+		
+		"tradeRequest": "",
+		"declaringFriendship": "",
+		
+		"outerColor": [185, 183, 175],
+		"innerColor": [119, 90, 58],
+		"style": "",
+		
+		"uniqueName": "Pacification of the Wasteland",
+		"uniques": [
+			"[+2 Gold] [in all cities] <when at war>",
+			"[+1 Happiness] [in all cities] <when not at war>",
+			"Gain [20] [Culture] <upon founding a city> <when number of [Cities] is more than [1]> <(modified by game speed)>",
+			"[-50]% Gold cost of acquiring tiles [in all cities]",
+			"[+10]% Production when constructing [All] buildings [in all cities] <in [Desert] tiles>"
+		]
+		"cities": [
+			"Shady Sands", "Boneyard", "Dayglow", "Vault City", "Camp McCarran",
+			"Junktown", "Redding", "Boulder City", "Maxson", "Klamath",
+			"Camp Golf", "Bitter Springs", "Primm", "Camp Searchlight", "Nipton"
+			]
+        "spyNames": [
+			"Hanlon", 
+			"Moore", 
+			"Oliver", 
+			"Hsu", 
+			"Crocker", 
+			"Seth", 
+			"Aradesh", 
+			"Sterling", 
+			"Dhatri",
+			"Boone"
+		]
+	},
+	{
+		"name": "New Vegas",
+		"leaderName": "Mr. House",
+		"adjective": ["New Vegas"],
+		"startBias": ["Desert"],
+		"preferredVictoryType": "Diplomatic",
+		"personality": "Mr. House",
+		"favoredReligion": "Followers of the Apocalypse",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "You laid the foundation for my victory, so fine - I'll permit myself some freedom in how to deal with you. I'm sure the assassins will wait for you to show up.",
+		"attacked": "I haven't shown my hand - I've shown one card. I've given my enemies a single, provocative datum upon which to fixate. They have no idea what other cards I'm holding. It's a strong hand, believe me - I dealt it to myself.",
+		"defeated": "May there be a hell for you... a TARTARUS... bleak, unending...",
+		"introduction": "This meeting has been a long time coming. I am Robert Edwin House, President, CEO, and sole proprietor of the New Vegas Strip.",
+    
+		"neutralHello": "Success depends on forethought, dispassionate calculation of probabilities, accounting for every stray variable.",
+		"hateHello": "Sorry to deny you a moment of private triumph, but you'll have to go elsewhere to sound your barbaric yawp.",
+		"denounced": "I don't respond well to threats. Now, where were we...?",
+		
+		"afterPeace": "I invite you to think carefully about what you do next... standing alone before me, surrounded by my heavily-armed guards.",
+		"tradeRequest": "I like to think that you have enough sense to make the right decision. The rewards for doing so are immense... as are the punishments for not doing so.",
+		"declaringFriendship": "Events of great import are about to unfold, with you taking a central role. To get started, all you need do is agree to help me.",
+		
+		"outerColor": [19, 45, 24],
+		"innerColor": [94, 124, 98],
+		"style": "",
+		
+		"uniqueName": "The House Always Wins",
+		"uniques": [
+			"May not annex cities",
+			"May buy items in puppet cities",
+			"Cannot build [Settler] units",
+			"[+1 Happiness] per every [100] [Gold]",
+			"[+1 Happiness] per every [250] [Gold]",
+			"[+1 Production] [in capital] <for every [50] [Gold]>",
+			"Gain [25] [Gold] <upon constructing [Market]>",
+			"Gain [25] [Gold] <upon constructing [Bank]>",
+			"Gain [25] [Gold] <upon constructing [Casino]>"
+			]
+		"cities": [
+			"New Vegas Strip"
+			"Westside"
+		],
+        "spyNames": [
+			"Mr. New Vegas", 
+			"Cachino", 
+			"Nero", 
+			"Big Sal", 
+			"Benny", 
+			"Swank", 
+			"Courier Six", 
+			"Victor", 
+			"Marilyn", 
+			"Jane"
+		]
+	},
+	{
+		"name": "Uncertified",
+		"leaderName": "Dr. Combatant",
+		"adjective": ["Uncertified "],
+		"startBias": ["Avoid [Coast]"],
+		"preferredVictoryType": "Domination",
+		//"personality": "Dr. Combatant",
+		//"favoredReligion": "",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "Prepare for war!",
+		"attacked": "You shall regret this!",
+		"defeated": "The victory is yours.",
+        "introduction": "Welcome, mighty leader.",
+		
+		"neutralHello": "Greetings.",
+		"hateHello": "What do you want?",
+		"denounced": "",
+		"neutralDenouncing": "",
+		"hateDenouncing": "",
+		
+		"tradeRequest": "Better hurry, I may change my mind.",
+		"declaringFriendship": "",
+		"neutralRejectingDemand": "",
+		"hateRejectingDemand": "",
+		"acceptingDemand": "",
+		
+		"outerColor": [35, 53, 73],
+		"innerColor": [229, 228, 172],
+		"style": "Dummy"
+		
+		"uniqueName": "Hostile Takeover",
+		"uniques": [
+			"[+2] Unit Supply per city",
+			"[-50]% maintenance costs <for [Land] units>",
+			"[-20]% Strength <for [{Military} {Land}] units> <when defending>",
+			"[+50]% Production when constructing [Military] units [in all cities] <when at war>"
+		],
+		"cities": [
+			"Towny", "Thunderstorm", "Portland", "Woodworks", "Crossroads",
+			"Happy Home", "Skerry", "Spynapple Island", "Rocket Arena", "Jade Springs",
+			"Absa", "Rustworks", "Sunset Plain", "Sakura City", "Spiketop",
+			"Spookyard", "Beta Island", "Rebellion Fortress", "", "",
+			"Area 51", "JBC Nyan School", "SurvivalTheKiller", "ÿʌô¦Ñt"
+		]
+		"spyNames": [
+			"Dums Bond",
+			"George Dummy",
+			"Ethan Fight",
+			"Dummy Bristow",
+			"Combat Forger",
+			"Natascha Combanoff",
+			"Dummy Hart"
+		]
+	},
+	{
+		"name": "Empire of the Rising Sun",
+		"leaderName": "Yoshiro",
+		"adjective": ["Rising Sun"],
+		"startBias": ["Coast"],
+		"preferredVictoryType": "Domination",
+		//"personality": "",
+		"favoredReligion": "Shinto",
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+		
+		"declaringWar": "The Imperial war machine has been unleashed. Do not struggle against what is inevitable.",
+		"attacked": "Anyone who stand in the way of our divine destiny will be swept aside by the march of history.",
+		"defeated": "",
+        "introduction": "You will bow before us or you will cease to exist.",
+		
+		"neutralHello": "",
+		"hateHello": "",
+		"denounced": "",
+		"neutralDenouncing": "You have dishonored your ancestors.",
+		"hateDenouncing": "Your intellect is as weak as your currency. Failure is your destiny. You disrespect yourself and your nation. You are made of stupid.",
+		
+		"tradeRequest": "",
+		"declaringFriendship": "",
+		"neutralRejectingDemand": "",
+		"hateRejectingDemand": "",
+		"acceptingDemand": "",
+		
+		"outerColor": [208, 208, 208],
+		"innerColor": [169, 83, 80],
+		
+		"uniqueName": "Divine Destiny",
+		"uniques": [
+			"No damage penalty for wounded units <for [non-[Air]] units>",
+			"[+2 Science] from all [Faith] buildings",
+			"[+2 Science] from all [Faith] buildings <after discovering [Astronomy]>",
+			"Earn [100]% of killed [Military] unit's [Strength] as [Faith]",
+			"Cannot build [Nuclear Weapon] units"
+		],
+		"cities": [
+			"Tokyo", "Osaka", "Kyoto", "Nagoya", "Kanazawa",
+			"Hiroshima", "Yokohama", "Wakayama", "Sendai", "Tokushima",
+			"Hagi", "Shuri", "Toyama", "Kumamoto", "Fukuoka",
+			"Kobe", "Fukui", "Kochi", "Sakai", "Akita",
+			"Matsue", "Niigata", "Takamatsu", "Okayama", "Shizuoka",
+			"Nagasaki", "Hakodate", "Kagoshima", "Akamazeki", "Amagasaki"
+		]
+		"spyNames": [
+			"Suki Toyama",
+			"Tatsu",
+			"Yuriko Omega",
+			"Kenji Tenzai",
+			"Shinzo Nagama",
+			"Naomi Shirada",
+			"Izumi",
+			"Shinji Shimada",
+			"Takara Sato",
+			"Imperial Commander"
+		]
+	},
+	//City-States
+	{
+		"name": "Madripoor",
+		"adjective": ["Madripoor"],
+		"cityStateType": "Mercantile",
+		"startBias": ["Coast"],
+
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"outerColor": [0, 0, 0],
+		"innerColor": [88, 154, 55],
+		"uniques": [
+		],
+		"cities": [
+			"Madripoor"
+		]
+	},
 	{
 		"name": "Meropis",
 		"adjective": ["Meropian"],
@@ -3419,55 +4288,57 @@
 			"Meropis"
 		]
 	},
-	*/
-	/*
 	{
-		"name": "",
-		"leaderName": "Duke Nukem",
-		"adjective": [""],
-		"startBias": ["None"],
-		"preferredVictoryType": "Domination",
-		//"favoredReligion": "",
-		
-		"startIntroPart1": "",
-		"startIntroPart2": "",
-		
+		"name": "Silent Hill",
+		"adjective": ["Silent Hill"],
+		"cityStateType": "Religious",
+		"startBias": ["Hill"],
+
 		"declaringWar": "",
-		"attacked": "Looks like you're... Fucked.",
+		"attacked": "",
 		"defeated": "",
-		"introduction": "",
-		
-		"neutralHello": "",
-		"hateHello": "",
-		"denounced": "Wow, that's a lotta words... Too bad I'm not reading em.",
-		
-		"tradeRequest": "",
-		"declaringFriendship": "",
-		
-		"outerColor": [96, 102, 112],
-		"innerColor": [215, 180, 30],
-		
-		"uniqueName": "",
+		"outerColor": [0, 0, 0],
+		"innerColor": [135, 164, 173],
 		"uniques": [
 		],
 		"cities": [
-			""
-		]
-		"spyNames": [
-			"",
-			"",
-			"",
-			"",
-			"",
-			"",
-			"",
-			""
-			"",
-			"",
-			"",
+			"Silent Hill"
 		]
 	},
-	*/
+	{
+		"name": "Skull Island",
+		"adjective": ["Skull Island"],
+		"cityStateType": "Cultured",
+		"startBias": ["Coast"],
+
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"outerColor": [0, 0, 0],
+		"innerColor": [238, 108, 28],
+		"uniques": [
+		],
+		"cities": [
+			"Skull Island"
+		]
+	},
+	{
+		"name": "Thneedville",
+		"adjective": ["Thneedville"],
+		"cityStateType": "Mercantile",
+		"startBias": ["Forest"],
+
+		"declaringWar": "",
+		"attacked": "",
+		"defeated": "",
+		"outerColor": [0, 0, 0],
+		"innerColor": [237, 126, 172],
+		"uniques": [
+		],
+		"cities": [
+			"Thneedville"
+		]
+	},
 	//Make Sure Waluigi is Always at the Bottom (Too Long)
 	{
 		"name": "Waluigi's Island",
@@ -3576,5 +4447,3 @@
 		]
 	},
 ]
-
-

@@ -46,6 +46,7 @@
 		]
 	},
 	*/
+	//A
 	{
 		"name": "Adam Susan",
 		// Stats focused personalities
@@ -158,6 +159,7 @@
 			{"text": ""}
 		]
 	},
+	//B
 	{
 		"name": "Barbie",
 		// Stats focused personalities
@@ -302,6 +304,43 @@
 			{"text": ""}
 		]
 	},
+	//C
+	{
+		"name": "Caesar",
+		// Stats focused personalities
+		"culture": 7,
+		"faith": 6,
+		"food": 6,
+		"gold": 7,
+		"happiness": 5,
+		"production": 9,
+		"science": 6,
+		// Behavour focused personalities
+		"military": 10,
+		"aggressive": 10,
+		"declareWar": 10,
+		"commerce": 5,
+		"diplomacy": 3,
+		"loyal": 1,
+		"expansion": 10,
+		"denounceWillingness": 10,
+
+		"priorities": {
+			"Tradition": 5,
+			"Liberty": 4,
+			"Honor": 10,
+			"Commerce": 3,
+			"Patronage": 0,
+			"Piety": 0,
+			"Rationalism": 3,
+			"Freedom": 0,
+			"Autocracy": 10,
+			"Order": 2
+		},
+		"uniques": [
+			//"Will not build [Giant Death Robot]"
+		]
+	},
 	{
 		"name": "Crazy Mita",
 		// Stats focused personalities
@@ -342,6 +381,7 @@
 			{"text": ""}
 		]
 	},
+	//D
 	{
 		"name": "Dedede",
 		// Stats focused personalities
@@ -374,6 +414,46 @@
 			"Autocracy": 8,
 			"Order": 1
 		},
+		"civilopediaText": [
+			{"text": ""}
+		]
+	},
+	{
+		"name": "Dick Richardson",
+		// Stats focused personalities
+		"culture": 6,
+		"faith": 5,
+		"food": 3,
+		"gold": 7,
+		"happiness": 6,
+		"production": 8,
+		"science": 9,
+		// Behavour focused personalities
+		"military": 9,
+		"aggressive": 9,
+		"declareWar": 9,
+		"commerce": 0,
+		"diplomacy": 0,
+		"loyal": 0,
+		"expansion": 9,
+		"denounceWillingness": 8
+
+		"priorities": {
+			"Tradition": 0,
+			"Liberty": 7,
+			"Honor": 6,
+			"Commerce": 6,
+			"Patronage": 0,
+			"Piety": 0,
+			"Rationalism": 8,
+			"Freedom": 0,
+			"Autocracy": 10,
+			"Order": 0
+		},
+		"uniques": [
+			//"Will not build [baseUnitFilter/buildingFilter]",
+			//"[relativeAmount]% weight to [baseUnitFilter/buildingFilter] for AI decisions"
+		]
 		"civilopediaText": [
 			{"text": ""}
 		]
@@ -451,6 +531,48 @@
 		]
 	},
 	{
+		"name": "Duke Nukem",
+		// Stats focused personalities
+		"culture": 5,
+		"faith": 4,
+		"food": 6,
+		"gold": 6,
+		"happiness": 9,
+		"production": 8,
+		"science": 7,
+		// Behavour focused personalities
+		"military": 9,
+		"aggressive": 7,
+		"declareWar": 5,
+		"commerce": 5,
+		"diplomacy": 5,
+		"loyal": 8,
+		"expansion": 0,
+		"denounceWillingness": 8
+
+		"priorities": {
+			"Tradition": 0,
+			"Liberty": 0,
+			"Honor": 7,
+			"Commerce": 3,
+			"Patronage": 3,
+			"Piety": 1,
+			"Rationalism": 2,
+			"Freedom": 4,
+			"Autocracy": 7,
+			"Order": 0
+		},
+		"uniques": [
+			//"Will not build [baseUnitFilter/buildingFilter]",
+			"[+75]% weight to [Military] for AI decisions",
+			"[+100]% weight to [Chaingun Cannoneer] for AI decisions",
+			"[+100]% weight to [EDF Tank] for AI decisions"
+		]
+		"civilopediaText": [
+			{"text": ""}
+		]
+	},
+	{
 		"name": "Dutch van der Linde",
 		// Stats focused personalities
 		"culture": 6,
@@ -486,6 +608,7 @@
 			{"text": ""}
 		]
 	},
+	//E
 	{
 		"name": "El Presidente",
 		// Stats focused personalities
@@ -526,6 +649,87 @@
 			{"text": ""}
 		]
 	},
+	//F
+	{
+		"name": "Farquaad",
+		// Stats focused personalities
+		"culture": 7,
+		"faith": 2,
+		"food": 5,
+		"gold": 5,
+		"happiness": 3,
+		"production": 9,
+		"science": 5,
+		// Behavour focused personalities
+		"military": 16,
+		"aggressive": 16,
+		"declareWar": 16,
+		"commerce": 5,
+		"diplomacy": 0,
+		"loyal": -10,
+		"expansion": 9,
+		"denounceWillingness": 16
+
+		"priorities": {
+			"Tradition": 0,
+			"Liberty": 1,
+			"Honor": 10,
+			"Commerce": 5,
+			"Patronage": 1,
+			"Piety": 1,
+			"Rationalism": 2,
+			"Freedom": 0,
+			"Autocracy": 10,
+			"Order": 0
+		},
+		"uniques": [
+			"[+250]% weight to [Duloc Guard] for AI decisions"
+		]
+		"civilopediaText": [
+			{"text": ""}
+		]
+	},
+	{
+		"name": "Father",
+		// Stats focused personalities
+		"culture": 0,
+		"faith": 0,
+		"food": 5,
+		"gold": 5,
+		"happiness": 5,
+		"production": 5,
+		"science": 10,
+		// Behavour focused personalities
+		"military": 10,
+		"aggressive": 9,
+		"declareWar": 7,
+		"commerce": 5,
+		"diplomacy": 0,
+		"loyal": 5,
+		"expansion": -10,
+		"denounceWillingness": 5
+
+		"priorities": {
+			"Tradition": 7,
+			"Liberty": 0,
+			"Honor": 0,
+			"Commerce": 0,
+			"Patronage": 0,
+			"Piety": 0,
+			"Rationalism": 10,
+			"Freedom": 0,
+			"Autocracy": 8,
+			"Order": 0
+		},
+		"uniques": [
+			//"Will not build [baseUnitFilter/buildingFilter]",
+			//"[relativeAmount]% weight to [baseUnitFilter/buildingFilter] for AI decisions"
+		]
+		"civilopediaText": [
+			{"text": ""}
+		]
+	},
+	//G
 	{
 		"name": "Gary Smith",
 		// Stats focused personalities
@@ -558,6 +762,46 @@
 			"Autocracy": 10,
 			"Order": 1
 		},
+		"civilopediaText": [
+			{"text": ""}
+		]
+	},
+	{
+		"name": "GLaDOS",
+		// Stats focused personalities
+		"culture": 2,
+		"faith": 0,
+		"food": 5,
+		"gold": 5,
+		"happiness": 5,
+		"production": 9,
+		"science": 20,
+		// Behavour focused personalities
+		"military": 7,
+		"aggressive": 10,
+		"declareWar": 12,
+		"commerce": 5,
+		"diplomacy": 1,
+		"loyal": 5,
+		"expansion": 5,
+		"denounceWillingness": 20
+
+		"priorities": {
+			"Tradition": 5,
+			"Liberty": 5,
+			"Honor": 5,
+			"Commerce": 5,
+			"Patronage": 5,
+			"Piety": 0,
+			"Rationalism": 100,
+			"Freedom": 0,
+			"Autocracy": 10,
+			"Order": 0
+		},
+		"uniques": [
+			//"Will not build [baseUnitFilter/buildingFilter]",
+			//"[relativeAmount]% weight to [baseUnitFilter/buildingFilter] for AI decisions"
+		]
 		"civilopediaText": [
 			{"text": ""}
 		]
@@ -604,6 +848,9 @@
 			{"text": ""}
 		]
 	},
+	//H
+	//I
+	//J
 	{
 		"name": "Joker",
 		// Stats focused personalities
@@ -645,6 +892,43 @@
 		]
 	},
 	{
+		"name": "Joshua Graham",
+		// Stats focused personalities
+		"culture": 7,
+		"faith": 10,
+		"food": 6,
+		"gold": 5,
+		"happiness": 8,
+		"production": 7,
+		"science": 7,
+		// Behavour focused personalities
+		"military": 7,
+		"aggressive": 5,
+		"declareWar": 5,
+		"commerce": 9,
+		"diplomacy": 8,
+		"loyal": 10,
+		"expansion": 7,
+		"denounceWillingness": 10
+
+		"priorities": {
+			"Tradition": 10,
+			"Liberty": 1,
+			"Honor": 5,
+			"Commerce": 6,
+			"Patronage": 3,
+			"Piety": 10,
+			"Rationalism": 5,
+			"Freedom": 7,
+			"Autocracy": 0,
+			"Order": 0
+		},
+		"uniques": [
+		]
+	},
+	//K
+	//L
+	{
 		"name": "Lex Luthor",
 		// Stats focused personalities
 		"culture": 5,
@@ -674,6 +958,47 @@
 			"Rationalism": 10,
 			"Freedom": 0,
 			"Autocracy": 10,
+			"Order": 0
+		},
+		"uniques": [
+			//"Will not build [baseUnitFilter/buildingFilter]",
+			//"[relativeAmount]% weight to [baseUnitFilter/buildingFilter] for AI decisions"
+		]
+		"civilopediaText": [
+			{"text": ""}
+		]
+	},
+	//M
+	{
+		"name": "Mr. House",
+		// Stats focused personalities
+		"culture": 4,
+		"faith": 1,
+		"food": 5,
+		"gold": 9,
+		"happiness": 7,
+		"production": 8,
+		"science": 9,
+		// Behavour focused personalities
+		"military": 9,
+		"aggressive": 0,
+		"declareWar": 0,
+		"commerce": 9,
+		"diplomacy": 9,
+		"loyal": 7,
+		"expansion": -10,
+		"denounceWillingness": 6
+
+		"priorities": {
+			"Tradition": 8,
+			"Liberty": 0,
+			"Honor": 2,
+			"Commerce": 10,
+			"Patronage": 5,
+			"Piety": 0,
+			"Rationalism": 6,
+			"Freedom": 3,
+			"Autocracy": 7,
 			"Order": 0
 		},
 		"uniques": [
@@ -720,6 +1045,7 @@
 			{"text": ""}
 		]
 	},
+	//N
 	{
 		"name": "Nassar Embry",
 		// Stats focused personalities
@@ -792,6 +1118,7 @@
 			{"text": ""}
 		]
 	},
+	//O
 	{
 		"name": "Osmund Saddler",
 		// Stats focused personalities
@@ -864,6 +1191,7 @@
 			{"text": ""}
 		]
 	},
+	//P
 	{
 		"name": "Penguin",
 		// Stats focused personalities
@@ -1049,6 +1377,46 @@
 		]
 	},
 	{
+		"name": "Preston Garvey",
+		// Stats focused personalities
+		"culture": 8,
+		"faith": 5,
+		"food": 9,
+		"gold": 6,
+		"happiness": 7,
+		"production": 5,
+		"science": 5,
+		// Behavour focused personalities
+		"military": 7,
+		"aggressive": 0,
+		"declareWar": -10,
+		"commerce": 9,
+		"diplomacy": 9,
+		"loyal": 9,
+		"expansion": 5,
+		"denounceWillingness": 8
+
+		"priorities": {
+			"Tradition": 5,
+			"Liberty": 9,
+			"Honor": 0,
+			"Commerce": 7,
+			"Patronage": 9,
+			"Piety": 2,
+			"Rationalism": 3,
+			"Freedom": 10,
+			"Autocracy": 0,
+			"Order": 0
+		},
+		"uniques": [
+			//"Will not build [baseUnitFilter/buildingFilter]",
+			//"[relativeAmount]% weight to [baseUnitFilter/buildingFilter] for AI decisions"
+		]
+		"civilopediaText": [
+			{"text": ""}
+		]
+	},
+	{
 		"name": "Princess Peach",
 		// Stats focused personalities
 		"culture": 9,
@@ -1088,6 +1456,8 @@
 			{"text": ""}
 		]
 	},
+	//Q
+	//R
 	{
 		"name": "Riddler",
 		// Stats focused personalities
@@ -1164,6 +1534,45 @@
 			{"text": ""}
 		]
 	},
+	{
+		"name": "Roger Maxson",
+		// Stats focused personalities
+		"culture": 6,
+		"faith": 8,
+		"food": 5,
+		"gold": 5,
+		"happiness": 6,
+		"production": 9,
+		"science": 10,
+		// Behavour focused personalities
+		"military": 10,
+		"aggressive": 5,
+		"declareWar": 5,
+		"commerce": 6,
+		"diplomacy": 7,
+		"loyal": 10,
+		"expansion": 8,
+		"denounceWillingness": 6
+
+		"priorities": {
+			"Tradition": 8,
+			"Liberty": 6,
+			"Honor": 7,
+			"Commerce": 5,
+			"Patronage": 3,
+			"Piety": 4,
+			"Rationalism": 10,
+			"Freedom": 8,
+			"Autocracy": 6,
+			"Order": 1
+		},
+		"uniques": [
+			//"Will not build [Atomic Bomber]",
+			//"Will not build [Nuclear Missile]",
+			//"Will not build [Giant Death Robot]"
+		]
+	},
+	//S
 	{
 		"name": "Shrek",
 		// Stats focused personalities
@@ -1305,6 +1714,47 @@
 			{"text": ""}
 		]
 	},
+	//T
+	{
+		"name": "Tandi",
+		// Stats focused personalities
+		"culture": 6,
+		"faith": 4,
+		"food": 8,
+		"gold": 7,
+		"happiness": 6,
+		"production": 5,
+		"science": 5,
+		// Behavour focused personalities
+		"military": 9,
+		"aggressive": 6,
+		"declareWar": 5,
+		"commerce": 9,
+		"diplomacy": 9,
+		"loyal": 9,
+		"expansion": 8,
+		"denounceWillingness": 6
+
+		"priorities": {
+			"Tradition": 4,
+			"Liberty": 8,
+			"Honor": 0,
+			"Commerce": 6,
+			"Patronage": 4,
+			"Piety": 1,
+			"Rationalism": 5,
+			"Freedom": 8,
+			"Autocracy": 4,
+			"Order": 0
+		},
+		"uniques": [
+			//"Will not build [baseUnitFilter/buildingFilter]",
+			//"[relativeAmount]% weight to [baseUnitFilter/buildingFilter] for AI decisions"
+		]
+		"civilopediaText": [
+			{"text": ""}
+		]
+	},
 	{
 		"name": "Terrence Hood",
 		// Stats focused personalities
@@ -1378,6 +1828,41 @@
 		},
 		"civilopediaText": [
 			{"text": ""}
+		]
+	},
+	{
+		"name": "The Master",
+		// Stats focused personalities
+		"culture": 5,
+		"faith": 10,
+		"food": 5,
+		"gold": 6,
+		"happiness": 0,
+		"production": 10,
+		"science": 8,
+		// Behavour focused personalities
+		"military": 10,
+		"aggressive": 9,
+		"declareWar": 10,
+		"commerce": 4,
+		"diplomacy": 3,
+		"loyal": 5,
+		"expansion": 10,
+		"denounceWillingness": 8
+
+		"priorities": {
+			"Tradition": 1,
+			"Liberty": 1,
+			"Honor": 10,
+			"Commerce": 5,
+			"Patronage": 2,
+			"Piety": 8,
+			"Rationalism": 10,
+			"Freedom": 0,
+			"Autocracy": 10,
+			"Order": 0
+		},
+		"uniques": [
 		]
 	},
 	{
@@ -1456,6 +1941,7 @@
 			{"text": ""}
 		]
 	},
+	//W
 	{
 		"name": "Waluigi",
 		// Stats focused personalities
@@ -1533,6 +2019,9 @@
 			{"text": ""}
 		]
 	},
+	//X
+	//Y
+	//Z
 	{
 		"name": "Zelda",
 		// Stats focused personalities

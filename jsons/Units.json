@@ -337,7 +337,7 @@
 			"[+28] Strength <during the [Industrial era]>",
 			"[+50] Strength <during the [Modern era]>",
 			"[+70] Strength <during the [Atomic era]>",
-			"[+90] Strength <during the [Information era]>",
+			"[+90] Strength <starting from the [Information era]>",
             "[+15]% Strength bonus for [{Military} {Land}] units within [2] tiles",
             "Can instantly construct a [Citadel] improvement <by consuming this unit>",
 			"Can be earned through combat <for [Land] units>",
@@ -503,7 +503,7 @@
 			"[+30] Strength <during the [Industrial era]>",
 			"[+50] Strength <during the [Modern era]>",
 			"[+60] Strength <during the [Atomic era]>",
-			"[+80] Strength <during the [Information era]>",
+			"[+80] Strength <starting from the [Information era]>",
 			"[+1] Sight", "Only available <when religion is enabled>", "Unbuildable", "Religious Unit"
 		],
 	},
@@ -526,7 +526,7 @@
 			"[+25] Strength <during the [Industrial era]>",
 			"[+50] Strength <during the [Modern era]>",
 			"[+70] Strength <during the [Atomic era]>",
-			"[+90] Strength <during the [Information era]>",
+			"[+90] Strength <starting from the [Information era]>",
 			"Only available <when religion is enabled>", 
 		],
 	},
@@ -540,7 +540,7 @@
 		"cost": 70
 		"uniques": [
 			"Free [Guadaña] appears <upon being defeated> <with [30]% chance>",
-			"Can build [Land] improvements on tiles", 
+			"Can build [Land] improvements on tiles",
 			"Automation is a primary action"
 		],
 	},
@@ -557,7 +557,7 @@
 			"[+25] Strength <during the [Industrial era]>",
 			"[+45] Strength <during the [Modern era]>",
 			"[+55] Strength <during the [Atomic era]>",
-			"[+75] Strength <during the [Information era]>",
+			"[+75] Strength <starting from the [Information era]>",
 			"Unbuildable"
 		],
 	},
@@ -585,7 +585,7 @@
 		"cost": 375,
 		"requiredTech": "Radar",
 		"uniques": [
-			"Earn [33]% of killed [Military] unit's [Strength] as [Science]"
+			"Earn [33]% of killed [Military] unit's [Strength] as [Science]",
 			"Gain [2] [Science] <upon ending a turn in a [City center] tile>",
 			"May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles>",
 			"Never appears as a Barbarian unit"
@@ -593,26 +593,28 @@
 		"attackSound": "shot"
 		// upgradesTo "XCOM Squad", "No Movement Cost to Pillage" in BNW
 	},
-	/*
 	{
 		"name": "Shoggoth",
 		"unitType": "Sword",
 		"uniqueTo": "R'lyeh",
 		"movement": 2,
 		"strength": 40,
+		"cost": 250,
+		"requiredTech": "Industrialization",
 		"obsoleteTech": "Scientific Theory",
 		"uniques": [
-			"Unit will heal every turn, even if it performs an action"
-			"[-15]% Strength for enemy [Military] units in adjacent [All] tiles"
+			"Heals [10] damage if it kills a unit",
+			"Can build [Land] improvements on tiles",
+			"Unit will heal every turn, even if it performs an action",
+			"[-15]% Strength for enemy [Land] units in adjacent [All] tiles",
 			"[+20] Strength <starting from the [Modern era]>",
 			"[+15] Strength <starting from the [Atomic era]>",
 			"[+25] Strength <starting from the [Information era]>",
-			"[+20] Strength <starting from the [Future era]>",
+			"[+20] Strength <starting from the [Future era]>"
 		],
 		"promotions": ["Amphibious"],
 		"attackSound": "nonmetalhit"
 	},
-	*/
 	{
 		"name": "Soldier Pig",
 		"unitType": "Sword",
@@ -835,7 +837,7 @@
 			"[+14] Strength <during the [Industrial era]>",
 			"[+30] Strength <during the [Modern era]>",
 			"[+46] Strength <during the [Atomic era]>",
-			"[+61] Strength <during the [Information era]>"
+			"[+61] Strength <starting from the [Information era]>"
 		],
 		"attackSound": "nonmetalhit",
 	},
@@ -1054,5 +1056,470 @@
 		],
 	},
 	*/
+	{
+		"name": "Kukku Cruiser",
+		"unitType": "Melee Water",
+		"replaces": "Destroyer",
+		"uniqueTo": "Battle Kukku Empire",
+		"movement": 6,
+		"strength": 60,
+		"interceptRange": 2,
+		"cost": 375,
+		"requiredTech": "Combustion",
+		"uniques": [
+			"Can see invisible [Submarine] units",
+			"[40]% chance to intercept air attacks",
+			"Withdraws before melee combat <with [80]% chance>",
+			"[+150]% Strength <vs [Submarine] units>"
+		],
+		"attackSound": "shipguns"
+	},
+	{
+		"name": "Pilot Combatant",
+		"unitType": "Fighter",
+		"replaces": "Fighter",
+		"uniqueTo": "Battle Kukku Empire",
+		"movement": 1,
+		"strength": 45,
+		"rangedStrength": 45,
+		"range": 8,
+		"interceptRange": 8,
+		"cost": 350,
+		"requiredTech": "Radar",
+		"upgradesTo": "Jet Fighter",
+		"uniques": [
+			"[100]% chance to intercept air attacks",
+			"[+150]% Strength <vs [Bomber] units>",
+			"[+150]% Strength <vs [Helicopter] units>"
+		],
+		"attackSound": "machinegun"
+	},
+	{
+		"name": "T-800",
+		"unitType": "Gunpowder",
+		"uniqueTo": "Cyberdyne Systems",
+		"movement": 3,
+		"strength": 125,
+		"cost": 500,
+		"uniques": [
+			"No defensive terrain penalty",
+			"Can only be built <in cities with a [Terminator Factory]>"
+		],
+		"attackSound": "tankshot"
+	},
+	{
+		"name": "T-Meg",
+		"unitType": "Armored",
+		"replaces": "Giant Death Robot",
+		"uniqueTo": "Cyberdyne Systems",
+		"movement": 5,
+		"strength": 150,
+		"cost": 425,
+		"requiredTech": "Nuclear Fusion",
+		"requiredResource": "Uranium",
+		"uniques": [
+			"Can move after attacking",
+			"No defensive terrain bonus",
+			"Invisible to others <within [1] tiles of a [{your} {City center}]>",
+			"Never appears as a Barbarian unit"
+		],
+		"attackSound": "gdrAttack"
+	},
+	{
+		"name": "Duloc Guard",
+		"unitType": "Sword",
+		"replaces": "Longswordsman",
+		"uniqueTo": "Duloc",
+		"movement": 2,
+		"strength": 18,
+		"cost": 90,
+		"requiredTech": "Steel",
+		"upgradesTo": "Musketman",
+		"obsoleteTech": "Gunpowder",
+		"requiredResource": "Iron",
+		"attackSound": "metalhit"
+	},
+	{
+		"name": "Sentry Turret",
+		"unitType": "Ranged Gunpowder",
+		"uniqueTo": "Aperture Science",
+		"range": 3,
+		"movement": 2,
+		"strength": 20,
+		"rangedStrength": 108,
+		"cost": 375,
+		"requiredTech": "Ballistics",
+		"uniques": [
+			"Must set up to ranged attack"
+		],
+		"attackSound": "machinegun"
+	},
+	{
+		"name": "Pigmask Soldier",
+		"unitType": "Gunpowder",
+		"replaces": "Infantry",
+		"uniqueTo": "Porky Empire",
+		"movement": 2,
+		"strength": 70,
+		"cost": 375,
+		"requiredTech": "Plastics",
+		"upgradesTo": "Mechanized Infantry",
+		"obsoleteTech": "Mobile Tactics",
+		"uniques": [
+			"[+15]% Strength <in [Friendly Land] tiles>",
+			"[-10]% Strength <in [non-[Friendly Land]] tiles>"
+		],
+		"attackSound": "shot"
+	},
+	/*
+	{
+		"name": "Warsuit",
+		"unitType": "Gunpowder",
+		"replaces": "Paratrooper",
+		"uniqueTo": "LexCorp",
+		"movement": 2,
+		"strength": 80,
+		"cost": 380,
+		"requiredTech": "Satellites",
+		"uniques": [
+			"All tiles cost 1 movement",
+			"Can pass through impassable tiles",
+			"[+50]% Strength <vs [Krypton] units>",
+			"May Paradrop to [Land] tiles up to [8] tiles away <in [{Friendly} {Land}] tiles>",
+			"Never appears as a Barbarian unit"
+		],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Bizarro",
+		"unitType": "Metahuman",
+		"uniqueTo": "LexCorp",
+		"movement": 6,
+		"strength": 200,
+		"cost": 500,
+		"uniques": [
+			"Instantly consumes [1] [Kryptonian DNA]",
+			"Unbuildable <when below [1] [Kryptonian DNA]>",
+			"All tiles cost 1 movement",
+			"Can pass through impassable tiles",
+			"May travel on Water tiles without embarking",
+			"Only available <starting from the [Atomic era]>"
+		],
+		"attackSound": "nonmetalhit"
+	},
+	*/
+	{
+		"name": "Chaingun Cannoneer",
+		"unitType": "Ranged Gunpowder",
+		"replaces": "Machine Gun",
+		"uniqueTo": "Earth Defense Forces",
+		"range": 1,
+		"movement": 2,
+		"strength": 60,
+		"rangedStrength": 60,
+		"cost": 350,
+		"requiredTech": "Ballistics",
+		"upgradesTo": "Mechanized Infantry",
+		"uniques": [
+			"[+25]% to Flank Attack bonuses"
+		],
+		"attackSound": "machinegun"
+		// Upgrades to Bazooka in BNW
+	},
+	{
+		"name": "EDF Tank",
+		"unitType": "Armored",
+		"replaces": "Modern Armor",
+		"uniqueTo": "Earth Defense Forces",
+		"movement": 5,
+		"strength": 100,
+		"cost": 425,
+		"requiredTech": "Lasers",
+		"requiredResource": "Aluminum",
+		"upgradesTo": "Giant Death Robot",
+		"uniques": [
+			"Can move after attacking",
+			"No defensive terrain bonus",
+			"[+25]% Strength <vs [Armored] units>",
+			"Never appears as a Barbarian unit"
+		],
+		"attackSound": "tankshot"
+	},
+	{
+		"name": "Combat King",
+		"unitType": "Sword",
+		"replaces": "Great General",
+		"uniqueTo": "Uncertified",
+		"movement": 2,
+		"strength": 10,
+		"uniques": [
+			"[+20]% Strength <when below [50] HP>",
+			"Destroys tile improvements when attacking",
+			"[+5] Strength <during the [Classical era]>",
+			"[+12] Strength <during the [Medieval era]>",
+			"[+18] Strength <during the [Renaissance era]>",
+			"[+28] Strength <during the [Industrial era]>",
+			"[+50] Strength <during the [Modern era]>",
+			"[+70] Strength <during the [Atomic era]>",
+			"[+90] Strength <starting from the [Information era]>",
+            "[+20]% Strength bonus for [{Military} {Land}] units within [1] tiles",
+            "Can instantly construct a [Citadel] improvement <by consuming this unit>",
+			"Can be earned through combat <for [Land] units>",
+            "Is part of Great Person group [General]",
+			"Great Person - [War]", "Unbuildable", "Uncapturable"],
+		"movement": 2
+	},
+	{
+		"name": "KamiDummy",
+		"unitType": "Gunpowder",
+		"uniqueTo": "Uncertified",
+		"movement": 2,
+		"strength": 20,
+		"cost": 325,
+		"requiredTech": "Dynamite",
+		"uniques": [
+			"Unable to capture cities",
+			"Self-destructs when attacking",
+			"[+300]% Strength <vs cities> <when attacking>",
+			"[+100]% Strength <vs [Military] units> <when attacking>",
+			"[+10] Strength <if [Manhattan Project] is constructed>"
+		],
+		"attackSound": "nonmetalhit"
+	},
+	{
+		"name": "Tsunami Tank",
+		"unitType": "Armored",
+		"replaces": "Modern Armor",
+		"uniqueTo": "Empire of the Rising Sun",
+		"movement": 5,
+		"strength": 100,
+		"cost": 425,
+		"requiredTech": "Lasers",
+		"requiredResource": "Aluminum",
+		"uniques": [
+			"Comment [Does not upgrade]",
+			"Can move after attacking",
+			"No defensive terrain bonus",
+			"[+100]% Strength <when [Embarked]>",
+			"[1] Movement point cost to embark",
+			"[1] Movement point cost to disembark",
+			"Never appears as a Barbarian unit"
+		],
+		"promotions": ["Amphibious"],
+		"attackSound": "tankshot"
+	},
+	{
+		"name": "King Oni",
+		"unitType": "Armored",
+		"replaces": "Giant Death Robot",
+		"uniqueTo": "Empire of the Rising Sun",
+		"movement": 5,
+		"strength": 150,
+		"cost": 425,
+		"requiredTech": "Nuclear Fusion",
+		"requiredResource": "Uranium",
+		"uniques": [
+			"Can move after attacking",
+			"No defensive terrain bonus",
+			"Never appears as a Barbarian unit"
+		],
+		"promotions": ["Shock I", "Charge"],
+		"attackSound": "gdrAttack"
+	},
+	{
+		"name": "Paladin",
+		"unitType": "Gunpowder",
+		"replaces": "Paratrooper",
+		"uniqueTo": "Brotherhood of Steel",
+		"movement": 2,
+		"strength": 80,
+		"cost": 400,
+		"requiredTech": "Radar",
+		"uniques": [ 
+			"Earn [100]% of killed [Military] unit's [Strength] as [Science]",
+			"May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles>",
+			"Never appears as a Barbarian unit"
+		],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Elder",
+		"unitType": "Gunpowder",
+		"replaces": "Great General",
+		"uniqueTo": "Brotherhood of Steel",
+		"movement": 2,
+		"strength": 12,
+		"uniques": [
+            "[+20]% Strength bonus for [Military] units within [2] tiles",
+            "Can instantly construct a [Citadel] improvement <once>",
+			"Can be earned through combat <for [Land] units>",
+            "Is part of Great Person group [General]",
+            "[This Unit] gets a name from the [BoS Elder] group",
+			"Great Person - [War]", "Unbuildable", "Uncapturable",
+			"[+6] Strength <after discovering [Iron Working]>",
+			"[+10] Strength <after discovering [Gunpowder]>",
+			"[+10] Strength <after discovering [Rifling]>",
+			"[+22] Strength <after discovering [Replaceable Parts]>",
+			"[+20] Strength <after discovering [Plastics]>",
+			"[+20] Strength <after discovering [Mobile Tactics]>"
+		],
+		"attackSound": "metalhit"
+	},
+	{
+		"name": "Legate",
+		"unitType": "Sword",
+		"replaces": "Great General",
+		"uniqueTo": "Caesar's Legion",
+		"movement": 2,
+		"strength": 10,
+		"uniques": [
+			"May capture killed [Barbarian] units <with [25]% chance>",
+            "[+15]% Strength bonus for [Military] units within [2] tiles",
+            "Can instantly construct a [Citadel] improvement <by consuming this unit>",
+			"Can be earned through combat <for [Land] units>",
+            "Is part of Great Person group [General]",
+            "[This Unit] gets a name from the [Legatus] group",
+			"Great Person - [War]", "Unbuildable", "Uncapturable",
+			"[+2] Strength <after discovering [Bronze Working]>",
+			"[+4] Strength <after discovering [Iron Working]>",
+			"[+6] Strength <after discovering [Steel]>",
+			"[+4] Strength <after discovering [Gunpowder]>",
+			"[+12] Strength <after discovering [Rifling]>",
+			"[+22] Strength <after discovering [Replaceable Parts]>",
+			"[+20] Strength <after discovering [Plastics]>",
+			"[+20] Strength <after discovering [Mobile Tactics]>"
+		],
+		"attackSound": "metalhit"
+	},
+	{
+		"name": "Praetorian Guard",
+		"unitType": "Sword",
+		"uniqueTo": "Caesar's Legion",
+		"movement": 2,
+		"strength": 16,
+		"cost": 50,
+		"requiredTech": "Civil Service",
+		"uniques": [
+			"Only available <after adopting [Honor]>",
+			"Can move immediately once bought",
+			"[+15]% Strength <when attacking> <when adjacent to a [Great Person] unit>",
+			"[+8] Strength <after discovering [Gunpowder]>",
+			"[+10] Strength <after discovering [Rifling]>",
+			"[+16] Strength <after discovering [Replaceable Parts]>",
+			"[+20] Strength <after discovering [Plastics]>",
+			"[+20] Strength <after discovering [Mobile Tactics]>"
+		],
+		"attackSound": "metalhit"
+	},
+	{
+		"name": "Laser Musketman",
+		"unitType": "Gunpowder",
+		"replaces": "Infantry",
+		"uniqueTo": "Commonwealth Minutemen",
+		"movement": 2,
+		"strength": 70,
+		"cost": 375,
+		"requiredTech": "Plastics",
+		"upgradesTo": "Mechanized Infantry",
+		"obsoleteTech": "Mobile Tactics",
+		"uniques": [
+			"[Great General] is earned [+25]% faster",
+			"[+15]% Strength <when fighting in [City-State] tiles>"
+		],
+		"attackSound": "lm"
+	},
+	{
+		"name": "Advanced Power Armor",
+		"unitType": "Gunpowder",
+		"replaces": "Mechanized Infantry",
+		"uniqueTo": "The Enclave",
+		"movement": 2,
+		"strength": 100,
+		"cost": 400,
+		"requiredTech": "Mobile Tactics",
+		"uniques": [
+			"[1] additional attacks per turn",
+			"Never appears as a Barbarian unit"
+		],
+		"attackSound": "shot"
+	},
+	{
+		"name": "Vertibird",
+		"unitType": "Helicopter",
+		"replaces": "Helicopter Gunship",
+		"uniqueTo": "The Enclave",
+		"movement": 8,
+		"strength": 60,
+		"cost": 425,
+		"requiredTech": "Computers",
+		"uniques": [
+			"[+50]% Strength bonus for [Military] units within [2] tiles <vs cities>",
+			"[+100]% Strength <vs [Armored] units>", 
+			"No defensive terrain bonus", 
+			"Can move after attacking",
+			"All tiles cost 1 movement", 
+			"Ignores Zone of Control", 
+			"Unable to capture cities", 
+			"Never appears as a Barbarian unit"
+		],
+		"attackSound": "machinegun"
+	},
+	/*
+	{
+		"name": "Courser",
+		"unitType": "Gunpowder",
+		"replaces": "Mechanized Infantry",
+		"uniqueTo": "The Institute",
+		"movement": 2,
+		"strength": 100,
+		"cost": 375,
+		"requiredTech": "Mobile Tactics",
+		"uniques": [
+			"May Paradrop to [Land] tiles up to [4] tiles away <in [{Friendly} {Land}] tiles>", 
+			"Never appears as a Barbarian unit"
+		],
+		"attackSound": "laserg"
+	},
+	*/
+	{
+		"name": "Securitron",
+		"unitType": "Ranged Gunpowder",
+		"replaces": "Machine Gun",
+		"uniqueTo": "New Vegas",
+		"range": 1,
+		"movement": 3,
+		"strength": 60,
+		"rangedStrength": 60,
+		"cost": 350,
+		"requiredTech": "Electronics",
+		"promotions": ["Cover I"],
+		"uniques": [
+			"Comment [Does not upgrade]",
+			"Comment [Does not obsolete]",
+			"Comment [Required tech [Electronics] vs [Ballistics]]"
+			"[+25] Strength <after discovering [Computers]>"
+		],
+		"attackSound": "machinegun"
+	},
+	{
+		"name": "Veteran Ranger",
+		"unitType": "Ranged Gunpowder",
+		"replaces": "Marine",
+		"uniqueTo": "New California",
+		"movement": 2,
+		"range": 2,
+		"strength": 80,
+		"rangedStrength": 100,
+		"cost": 40,
+		"requiredTech": "Replaceable Parts",
+		"upgradesTo": "Infantry",
+		"promotions": ["Cover I"],
+		"uniques": [
+			"[+1] Range <in [Fort] tiles>",
+			"[+1] Sight <in [Desert] tiles>",
+			"[+1] Movement <in [Desert] tiles>"
+		],
+		"attackSound": "shot"
+	},
 ]
 	

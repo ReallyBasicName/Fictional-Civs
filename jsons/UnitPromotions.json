@@ -31,10 +31,24 @@
 			"[+50]% Strength"
 		]
 	},
+	/*
+	{
+		"name": "Kryptonian DNA Harvester",
+		"uniques": [
+			"Instantly gain [1] [Kryptonian DNA] <upon defeating a [Krypton] unit> <with [10]% chance>"
+		]
+	},
+	*/
 	{
 		"name": "My Armor",
 		"uniques": [
 			"May capture killed [Armored] units <with [25]% chance>"
+		]
+	},
+	{
+		"name": "Without Borders",
+		"uniques": [
+			"May enter foreign tiles without open borders"
 		]
 	},
 	{
